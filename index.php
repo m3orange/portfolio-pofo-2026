@@ -164,7 +164,9 @@
               Vestibulum ante ipsum primis in faucibus orci luctus 
             </h6>
 
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec pulvinar, quam sed mollis elementum, nisi magna faucibus odio, nec sodales nunc nunc sed mi. Vestibulum massa arcu, efficitur in semper ut, tempus id risus. 
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec pulvinar, quam sed mollis elementum, nisi magna faucibus odio, nec sodales nunc nunc sed mi. Vestibulum massa arcu, efficitur in semper ut, tempus id risus. </p>
+
+              <p>Add caption explaining that these we done in collaboration with other team members.</p>
             </div>
           </div>
           <div class="col-12 col-xxl-9 col-xl-9 col-lg-12 px-3">

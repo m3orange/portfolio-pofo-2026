@@ -61,7 +61,7 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
                         <details class="acc-07__item soft-skills"><!--open-->
                             <summary class="acc-07__q">
                                 <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                            I'm passionate about problem solving: I'm 100% convinced that EVERYTHING can be designed better.</summary>
+                            I'm passionate about problem solving and I'm 100% convinced that EVERYTHING can be designed better.</summary>
                             <div class="acc-07__a">
                                 <ul>
                                     <li>Take me into any bathroom and I'll give you a full teardown of what's wrong with it. I can't switch off the "why was it built this way, and why isn't it actually solving the problem?" reflex.</li>
@@ -74,44 +74,15 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
                         <details class="acc-07__item soft-skills"><!--open-->
                             <summary class="acc-07__q">
                                 <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                                I do my best work, and enjoy the design process the most, when working in teams.</summary>
+                                I do my best wor when working in teams and I welcome my peers' criticism.</summary>
                             <div class="acc-07__a">
                                 <ul>
-                                    <li>The best ideas rarely arrive fully formed from one brain. I do my sharpest thinking bouncing off PMs, engineers, and other designers.</li>
                                     <li>I'm a firm believer in leaving egos at the door and structuring a project's team based on the superpowers that each member brings to the table who is best at each of the tasks. The goal is to always set the team for success.</li>
                                 </ul>
                             </div>
                         </details>
 
 
-                        <details class="acc-07__item soft-skills"><!--open-->
-                            <summary class="acc-07__q">
-                                <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                                 I'm equal parts confident in what I know as a designer, and ok with raising my hand when I don't have sufficient knowledge and need support.</summary>
-                            <div class="acc-07__a">
-                                <ul>
-                                    <li>"I don't know yet, but I know how to find out" is a complete sentence. Knowing where my expertise ends is part of the expertise.</li>
-                                </ul>
-                            </div>
-                        </details>
-
-
-                        <details class="acc-07__item soft-skills"><!--open-->
-                            <summary class="acc-07__q">
-                                <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                                I welcome criticism: I survived 5 years of architectural school.</summary>
-                            <div class="acc-07__a">
-                                <ul>
-                                    <li>Public crits at 2am build a thick skin and a good ear — I've learned to hear the note under the noise and separate my ego from the work.</li>
-                                    <li>I admit that sometimes I can get stuck with a particular approach and I recognize that I need fresh eyes to help me validate whether that's the right path, or help me understand whether I've missing something in my analysis.</li>
-                                </ul>
-                            </div>
-                        </details>
-
-                        <details class="acc-07__item soft-skills"><!--open-->
-                            <summary class="acc-07__q"><span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                            I'm fluent in English and Spanish and have basic understanding of French Portuguese.</summary>
-                        </details>
 
                         <details class="acc-07__item soft-skills"><!--open-->
                             <summary class="acc-07__q">
@@ -127,29 +98,7 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
                         <details class="acc-07__item soft-skills"><!--open-->
                             <summary class="acc-07__q">
                                 <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                                I'm not afraid to speak my mind and I'm proactive in recommending different approaches. </summary>
-                            <div class="acc-07__a">
-                                <ul>
-                                    <li>I'll champion an idea hard and drop it just as fast when someone makes a better case. The goal is the right answer, not my answer.</li>
-                                    <li>Design is best done in environments with constant brainstorming and discussions that welcome challenging ideas and design decisions.</li>
-                                </ul>
-                            </div>
-                        </details>
-                        <details class="acc-07__item soft-skills"><!--open-->
-                            <summary class="acc-07__q">
-                                <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                                I'm good at creating engaging presentations. </summary>
-                            <div class="acc-07__a">
-                                <ul>
-                                    <li>I'm particularly good at hunting down for fun metaphors that turn technicalm, boring concepts into easy-to-digest insight.</li>
-                                    <li>Give me a dense system diagram and I'll find the one analogy that makes the whole room nod at once.</li>
-                                </ul>
-                            </div>
-                        </details>
-                        <details class="acc-07__item soft-skills"><!--open-->
-                            <summary class="acc-07__q">
-                                <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                                As detailed-oriented as any purist Swiss designer. That said, once "form has followed function", I believe in adding an extra level of fun.</summary>
+                                As detailed-oriented as any purist Swiss designer.</summary>
                             <div class="acc-07__a">
                                 <ul>
                                     <li>Grids, spacing, and type hierarchy are non-negotiable: I guarantee I'll notice the 2px nobody else did.</li>
@@ -339,7 +288,8 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                 <div class="row rsm-item-details">
                                     <div class="col col-12">
                                         <div class="rsm-item-bullets">
-                                        Collective exhibition by the MFADesign Program at the School of Visual Arts' Westside Gallery, NYC. Exhibited "iNterventiOn" (4'x5', wooden light boxes and shelving, with collected and found objects).
+                                        Collective exhibition by the MFADesign Program at the School of Visual Arts' Westside Gallery, NYC. 
+                                        <!-- Exhibited "iNterventiOn" (4'x5', wooden light boxes and shelving, with collected and found objects). -->
                                         </div>
                                     </div>
                                 </div>
@@ -352,7 +302,8 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                 <div class="row rsm-item-details">
                                     <div class="col col-12">
                                         <div class="rsm-item-bullets">
-                                        Part of thirteen architects invited to exhibit artwork in the Galería Botello, in San Juan, Puerto Rico. Exhibited "Espiral" (Spiral), a series of eight digital collages. (5"x7", printed on vellum).
+                                        Part of thirteen architects invited to exhibit artwork in the Galería Botello, in San Juan, Puerto Rico.
+                                        <!-- Exhibited "Espiral" (Spiral), a series of eight digital collages. (5"x7", printed on vellum). -->
                                         </div>
                                     </div>
                                 </div>
@@ -372,7 +323,7 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
                             <div class="col col-12 col-xl-12 col-lg-6 col-md-12">
                                 <div>
                                     <div class="margin-10px-bottom">
-                                        <ul style="line-height: 1.5em;">
+                                        <ul style="line-height: 1.5em; list-style: disc;">
                                             <li>Code for Puerto Rico (2021)</li>
                                             <li>Founding member of the Young Collectors Group, Museum of Art of Puerto Rico (2005-06).</li>
                                             <li>Collectors VIP Programme in the ARCO Art Fair in Madrid since 2001.</li>

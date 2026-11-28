@@ -64,7 +64,7 @@ iFrame Only:  https://codyhouse.co/app/components/demo/demo-mega-site-navigation
                                 <div class="mega-nav__sub-nav-wrapper">
 
                                         <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-3">
-                                            <?php include ROOT_PATH . 'includes/global-nav-menu-card-02.php'; ?>
+                                            <?php include ROOT_PATH . 'includes/global-nav-menu-cards.php'; ?>
                                         </div>
                                 </div>
                             </li><!--mega-nav__item js-mega-nav__item-->
