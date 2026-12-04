@@ -8,7 +8,7 @@
               <div class="hero-statement">
                 <div class="col col-12 col-xxl-8 col-xl-11 col-lg-12 sm-margin-20px-bottom statement-wrapper">
                   <h1>I'm a senior product designer with a passion for <span class="hero-emphasis-orange">human-centered
-                      design, technology and usability.</span> I'm seeking a position in <span class="hero-emphasis-orange">design engineering.</span></h1>
+                      design, technology and usability.</span> I'm seeking a position in <span class="hero-emphasis-orange">product design & engineering.</span></h1>
                 </div>
               </div>
               <!-- <div class="blurred-panel"></div> -->

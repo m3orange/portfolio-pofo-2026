@@ -1,18 +1,3 @@
-<!-- start accordions style 01 section -->
-
-<div id="anchor-01" class="anchor-wrapper">
-   <section id="big-section-title-opener" class="wow fadeIn"> <!--section-with-border-top-->
-      <div class="container">
-         <div class="row">
-            <div class="col col-12 col-lg-10">
-               <div class="big-section-title-opener">
-                  <h4 class="font-weight-500 text-black">I'm trained in architecture and graphic design, and have 25+ years of multidisciplinary design experience {print, brand, web}. For the past 12, I have been focused on product design and UX engineering.</h4>
-               </div>
-            </div>
-         </div>
-      </div>
-   </section>
-</div>
 
 <div id="anchor-02" class="anchor-wrapper">
    <section class="wow fadeIn section-with-border-top">
@@ -31,14 +16,13 @@
 
                   <div class="panel">
                      <div class="panel-heading">
-                        <a data-toggle="collapse" href="#design1" class="collapsed" aria-expanded="false">
+
                            <div class="panel-title">
                               <h5>My favorite challenges involve turning complex data and workflows into intuitive experiences, always maintaining a relentless focus on real user needs and design heuristics. </h5>
-                              <span class="float-right"><i class="ti-plus"></i></span>
                            </div>
-                        </a>
+
                      </div>
-                     <div id="design1" class="panel-collapse collapse" aria-expanded="true" role="tablist">
+                     <div id="design1" >
                         <!-- Add data-parent="#accordion-design" to have one panel open at a time-->
                         <div class="panel-body">
                            <h6>
@@ -47,13 +31,6 @@
                                  </li>
                               </ul>
                            </h6>
-                           <div class="row intro-examples intro-example-01">
-                              <div class="col col-12 intro-example-image-area">
-                                 <div class="example-info-box"><a href="<?= BASE_URL ?>projects/map-tools/index.php"> View project<i class="ti-arrow-right" style="border: 0px!important;"></i></a>
-                                 </div>
-                                 <img src="<?= BASE_URL ?>home/intro-examples-01.jpg" />
-                              </div>
-                           </div>
                         </div>
                      </div>
                   </div>

@@ -13,12 +13,14 @@
         <div class="container h-100 hero-statement">
           <div class="row h-100"> <!-- m-0 p-0-->
 
-                <div class="col col-12 col-md-7 d-flex flex-column"> <!--text-left text-md-start justify-content-center -->
-                    <div class="breadcrumb">Technical Knowledge</div>
-                    <h1><span class="hero-emphasis-orange">I'm fluent in code.</span></h1>
-                </div>
-                <div class="col col-12 col-md-5 d-flex flex-column"> <!--text-left text-md-start justify-content-center -->
-Add                </div>
+<div class="col col-12 col-md-10 d-flex flex-column about-intro-text"> <!--text-left text-md-start justify-content-center -->
+<div class="breadcrumb-about-page">Technical Knowledge</div>
+<h1>I'm fluent in code.</h1>
+<h6>
+I trained myself extensively in hands-on front-end programming to understand how my designs would be built, and to make sure that my work was always rooted in reality.
+</h6>
+</div>
+
 
           </div>
         </div>
@@ -27,8 +29,19 @@ Add                </div>
 
   <style>
 
-    h1{ color: white;}
 
+.about-intro-text{
+    justify-content: center;
+}
+
+    h1{ }
+
+
+    .about-intro-text h1, .about-intro-text h6{
+color: white !important;
+font-weight: 500 !important;
+    font-family: var(--alt-text-2) !important;
+    }
 
 .about .video-background-container {
     position: relative;
@@ -46,19 +59,19 @@ Add                </div>
     padding: 80px 0 0 0;
 }
 
-.about .hero-statement .col{
+/* .about .hero-statement .col{
     border: 1px solid rgba(255,255,255,0.2);
-}
+} */
 
 .about #home-hero-opener{
     background-repeat: no-repeat !important;
 }
-.breadcrumb{
+.breadcrumb-about-page{
     font-size: 14px;
     text-transform: uppercase;
     color: rgba(255,255,255,0.7);
     padding: 0px;
-    margin: 0 0 40px 0;
+    margin: 0 0 20px 0;
 }
 
 /*
@@ -78,35 +91,35 @@ Add                </div>
     <div class="col col-12 col-lg-4 section-divider-numbered-02" style="flex-direction: column; justify-content: space-between!important;">
         <div class="row" style="flex-direction: column;">
             <div class="big-number">01</div>
-            <div class="big-section-title"><h4>I'm a full-stack designer.</h4></div>
+            <img src="<?= BASE_URL ?>about/brad-frost-tweet-03.png" style="max-width: 75%; margin-top: 30px;">
         </div>
-            <img src="<?= BASE_URL ?>about/brad-frost-tweet-03.png" style="max-width: 90%;">
+            
     </div>
 
     <div class="col col-12 col-lg-8">
      <div class="home-strong-areas-tabs tab-content">
-      <div id="tab3_sec1" class="tab-pane active show">
-       <div class="col col-12 p-0 wow fadeIn" data-wow-delay="0s">
-        <div class="unicorn-intro">
-            Just like an architect needs to understand engineering principles in load bearing or material mechanics, I needed to understand exactly how my designs would be built, and make sure that my work was rooted in reality. I trained myself extensively in hands-on front-end programming.
-        </div>
-        <div class="full-stack-lifecycle-diagram">
-            <img src="<?= BASE_URL ?>about/fs-designer-lifecycle-rev.png">
-        </div>
-        <div class="row">
-            <div class="col col-12 col-lg-8" style="padding-top:10px;">
-                <p style="margin-bottom: 15px; font-size: 20px;">As a result, my skillset range is wider than the average designer (I'm often called a 🦄), and have a more comprehensive insight into what goes on in the development process. More importantly, I'm able to have deeper conversations with engineers without too much getting lost in translation.</p>
-                <p style="margin-bottom: 15px; font-size: 20px;">Whether it's about asking the right questions about constraints, or trying to negotiate new options that work for everyone, I'm often able to get better outcomes in what our design team is trying to achieve.</p>
-            </div>
-            <div class="col col-12 col-lg-4">
-                <div class="i-built-this-website">
-                    <p>I built this website myself. I built it over a template and using this stack: PHP, CSS, Javascript, Bootstrap, SQL with PHPMyAdmin & Strapi</p>
-                </div>
-            </div>
 
-        </div>
-       </div>
-      </div>
+<div class="col col-12 p-0 wow fadeIn" data-wow-delay="0s">
+    <div class="unicorn-intro">
+    Just like an architect needs to understand engineering principles in load bearing or material mechanics, I needed to understand how my work would be implemented. 
+    </div>
+
+
+
+        <p style="margin-bottom: 15px; font-size: 20px;">I set out to learn how to code and, as a result, my skillset's range is wider than the average designer (I'm often called a 🦄). I've gained a more comprehensive insight into what goes on in the development process, and more importantly, I'm able to have deeper conversations with engineers without getting lost in [code] translation.</p>
+        <p style="margin-bottom: 15px; font-size: 20px;">Whether it's about asking the right questions about constraints, or negotiating tradeoffs that work well for everyone, I'm often able to get better outcomes in what I'm trying to achieve.</p>
+
+
+
+
+    <div class="full-stack-lifecycle-diagram">
+        <img src="<?= BASE_URL ?>about/fs-designer-lifecycle-rev.png">
+    </div>
+    <div class="i-built-this-website">
+        <p>I built this website myself. I built it over a template and using this stack: PHP, CSS, Javascript, Bootstrap, SQL with PHPMyAdmin & Strapi</p>
+    </div>
+</div>
+
 
      </div>
     
