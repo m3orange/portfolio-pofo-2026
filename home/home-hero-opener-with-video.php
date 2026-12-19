@@ -119,10 +119,6 @@ background-color: rgb(255 255 255 / 39%);
     .hero-statement h1{
       font-size: 70px; 
       line-height: 1.4em;
-
-      /* Guides - delete */
-      border-left: 2px solid #FF0000;
-      padding-left: 6px!important;
     }
 
     #home-hero-opener{
@@ -135,10 +131,6 @@ background-color: rgb(255 255 255 / 39%);
     .hero-statement h1{
         font-size: 58px; 
       line-height: 1.4em;
-
-    /* Guides - delete */
-      border-left: 2px solid #2596CA;
-      padding-left: 6px!important;
     }
 
     #home-hero-opener{
@@ -160,10 +152,6 @@ background-color: rgb(255 255 255 / 39%);
     .hero-statement h1{
         font-size: 58px; 
         line-height: 1.4em;
-
-        /* Guides - delete */
-        border-left: 2px solid #FF7700;
-        padding-left: 6px!important;
     }
       #home-hero-opener{
         height: 80vh!important;
@@ -180,10 +168,6 @@ background-color: rgb(255 255 255 / 39%);
       .hero-statement h1{
         font-size: 46px; 
         line-height: 1.4em;
-
-      /* Guides - delete */
-        border-left: 2px solid #7E1FD4;  
-        padding-left: 6px!important;
       }
 
       #home-hero-opener{
@@ -203,10 +187,6 @@ background-color: rgb(255 255 255 / 39%);
       .hero-statement h1{
           font-size: 34px; 
           line-height: 1.4em;
-
-      /* Guides - delete */
-        border-left: 2px solid #479A09;  
-        padding-left: 6px!important;
       }
 
       #home-hero-opener{

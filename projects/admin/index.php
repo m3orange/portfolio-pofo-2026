@@ -201,10 +201,10 @@ $slideshow = getAssets($pdo, 3, 'slideshow');
                         
                         <div class="swiper-wrapper">
 
-                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-01@0.5x.png"></div>
-                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-02a@0.5x.png"></div>
-                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-02b@0.5x.png"></div>
-                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-02c@0.5x.png"></div>
+                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-01.png"></div>
+                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-02.png"></div>
+                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-03.png"></div>
+                            <div class="swiper-slide"><img class="before-afters" src="<?= BASE_URL ?>projects/admin/assets/before-afters/before-after-04.png"></div>
 
                         </div>
                         <div

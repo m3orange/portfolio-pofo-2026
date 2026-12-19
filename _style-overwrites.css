@@ -992,24 +992,16 @@ add red
     background-color: #898989;
 }
 
-.accordion-style1 .panel-heading {
-    padding: 16px 0 20px 0;
-}
 
 
 .home .accordion-style1 li {
     color: #222 !important;
-    margin-bottom: 20px!important;
+    margin-bottom: 0px!important;
     font-weight: 400 !important;
     line-height: 1.4em !important;
     font-family: var(--ibm-sans-body-01);
     /* font-size: 22px!important; */
 }
-
-.home .accordion-style1 ul {
-    padding-inline-start: 20px !important;
-}
-
 
 
 
@@ -1038,7 +1030,7 @@ add red
     font-weight: 500 !important;
     line-height: 1.25em !important;
     font-family: var(--alt-text-2) !important;
-    padding: 2px 0;
+    padding:0 0 8px 0;
 }
 
 .intro-example-02 .accordion-style1 h6 {
@@ -1053,10 +1045,6 @@ line-height: 1.2em !important;
     font-size: 22px !important;
 }
 
-.accordion-style1.panel-group .panel-heading {
-    border: 0px;
-    border-bottom: 2px solid rgba(0, 0, 0, 0.5);
-}
 
 .panel-heading {
     display: flex !important;
@@ -4509,4 +4497,12 @@ background-color: var(--brutalist-orange);
     position: absolute;
     top: 50%;
     right: 25%;
+}
+
+
+
+.home-nutshell-block{
+    padding-left: 30px;
+    border-left: 1px solid rgba(0,0,0,1.0);
+    margin-bottom: 60px;
 }

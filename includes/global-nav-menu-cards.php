@@ -11,7 +11,7 @@
         </a>
         <div class="margin-top-sm card-info">
             <div class="card-title"><a class="mega-nav__card-title" href="<?= BASE_URL ?>projects/atlas-ui/index.php" title="Atlas UI">Atlas UI</a></div>
-            Redefining the user experience in a geospatial visualization and analytics tool
+            Redefining user experience in a geospatial visualization and analytics tool
         </div>
     </div> 
 
@@ -23,7 +23,7 @@
         </a>
         <div class="margin-top-sm card-info">
             <div class="card-title"><a class="mega-nav__card-title" href="<?= BASE_URL ?>projects/atlas-design-system/index.php" title="Atlas Design System">Atlas Design System</a></div> 
-            Design system for a large data geospatial visualization tool  
+            Design system for a geospatial visualization tool handling big data
         </div>
     </div> 
 
@@ -33,7 +33,7 @@
         </a>
         <div class="margin-top-sm card-info">
             <div class="card-title"><a class="mega-nav__card-title" href="<?= BASE_URL ?>projects/admin/index.php" title="Admin Platform">Admin Platform</a></div>
-            Handling complex data and multiple user types in an administrative platform
+            Handling roles and permissions in a SaaS account administrative platform
         </div>
     </div> 
 
@@ -55,7 +55,7 @@
         </a>
         <div class="margin-top-sm card-info">
             <div class="card-title"><a class="mega-nav__card-title" href="<?= BASE_URL ?>projects/map-tools/index.php" title="Map Tools">Map Tools</a></div>
-            Optimizing the navigation through a satellite imagery streaming and tasking application
+            Reassessing the user experience through mapping and data analysis environments
 
         </div>
     </div> 

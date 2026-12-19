@@ -111,8 +111,8 @@
                               <div class="bg-black margin-25px-bottom separator-line-horrizontal-medium-light2">
                               </div>
                               <span
-                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Atlas</span>
-                              <p>Design system for a geospatial imagery application</p>
+                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Atlas Design System</span>
+                              <p>Design system for a geospatial visualization tool handling big data and complex workflows</p>
                             </div>
                           </div>
                         </div>
@@ -137,9 +137,8 @@
                               <div class="bg-black margin-25px-bottom separator-line-horrizontal-medium-light2">
                               </div>
                               <span
-                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Admin
-                                Module</span>
-                              <p>Account & user management module for a geospatial insight platform</p>
+                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Admin Module</span>
+                              <p>Handling roles and permissions in a SaaS account administrative platform</p>
                             </div>
                           </div>
                         </div>
@@ -162,9 +161,8 @@
                               <div class="bg-black margin-25px-bottom separator-line-horrizontal-medium-light2">
                               </div>
                               <span
-                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Atlas
-                                UI</span>
-                              <p>UI redesign for a geospatial visualization and analytics tool </p>
+                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Atlas UI</span>
+                              <p>Redefining user experience in a geospatial visualization and analytics tool</p>
                             </div>
                           </div>
                         </div>
@@ -189,7 +187,7 @@
                               </div>
                               <span
                                 class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Musicasa</span>
-                              <p>Marketplace connecting emerging musicians with home concerts
+                              <p>Marketplace that matches emerging music artists with home owners wanting to host concerts
                               </p>
                             </div>
                           </div>
@@ -214,9 +212,8 @@
                               <div class="bg-black margin-25px-bottom separator-line-horrizontal-medium-light2">
                               </div>
                               <span
-                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Map
-                                Tools</span>
-                              <p>Ideal state visualization for satellite imagery visualization
+                                class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">Map Tools</span>
+                              <p>Reassessing the user experience through mapping and data analysis environments
                               </p>
                             </div>
                           </div>
@@ -241,7 +238,7 @@
                               </div>
                               <span
                                 class="line-height-normal text-white-2 margin-5px-bottom d-block featured-work-title">IDD</span>
-                              <p>Incident management platform</p>
+                              <p>Incident-management platform for monitoring satellite-imagery data pipelines</p>
                             </div>
                           </div>
                         </div>
