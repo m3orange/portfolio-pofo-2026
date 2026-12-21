@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="<?= BASE_URL ?>mega-menu-codyhouse/mega-site-navigation.css">
     <noscript><link rel="stylesheet" href="<?= BASE_URL ?>mega-menu-codyhouse/mega-site-navigation-downloaded.css"></noscript>
 
-
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <link rel="stylesheet" href="<?= BASE_URL ?>side-nav-toc/site.css" />
     <script src="<?= BASE_URL ?>side-nav-toc/script.js" defer></script>
@@ -83,6 +83,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
 
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 
     <!--ERASE SOON-->
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">

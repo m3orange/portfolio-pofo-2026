@@ -1,6 +1,6 @@
 
 header nav.navbar{
-      background-color: rgba(0, 0, 0, 0.8)!important;
+      background-color: transparent!important;
       backdrop-filter: blur(60px)!important;
             -webkit-backdrop-filter: blur(60px)!important;
       /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25)!important; */

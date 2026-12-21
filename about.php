@@ -8,40 +8,60 @@
     <?php include ROOT_PATH . 'includes/global-nav.php'; ?>
     <!-- end header -->
 
- <section id="home-hero-opener" class="p-0 position-relative wow color-around-svg">
-
-        <div class="container h-100 hero-statement">
-          <div class="row h-100"> <!-- m-0 p-0-->
-
-<div class="col col-12 col-md-10 d-flex flex-column about-intro-text"> <!--text-left text-md-start justify-content-center -->
-<div class="breadcrumb-about-page">Technical Knowledge</div>
-<h1>I'm fluent in code.</h1>
-<h6>
-I trained myself extensively in hands-on front-end programming to understand how my designs would be built, and to make sure that my work was always rooted in reality.
-</h6>
-</div>
-
-
-          </div>
+ <section id="home-hero-opener" class="p-0 position-relative wow color-around-svg bg-static-gradients-01">
+    <div class="container h-100 hero-statement">
+        <div class="row h-100"> <!-- m-0 p-0-->
+        <div class="col col-12 col-md-10 d-flex flex-column about-intro-text"> 
+            <div class="hero-statement">
+                <div class="breadcrumb-secondary-pages">Technical Knowledge</div>
+                <h1>I'm fluent in code.</h1>
+            </div>
         </div>
-
+        </div>
+    </div>
   </section>
 
-  <style>
 
 
-.about-intro-text{
-    justify-content: center;
-}
-
-    h1{ }
+ <section id="unicorn" class="wow fadeIn section-with-border-top" style="border: 0px;">
+  <div class="container">
+   <div class="row" style="height: 100%;">
 
 
-    .about-intro-text h1, .about-intro-text h6{
-color: white !important;
-font-weight: 500 !important;
-    font-family: var(--alt-text-2) !important;
+    <div class="col col-12 col-lg-4 section-divider-numbered-02" style="flex-direction: column; justify-content: space-between!important; flex-direction: column;">
+        <div class="row" style="flex-direction: column;  height: 100%; ">
+            <div class="big-number">01</div>
+            <img src="<?= BASE_URL ?>about/brad-frost-tweet-03.png" style="max-width: 75%; margin-top: 30px;">
+        </div>
+            
+    </div>
+
+    <div class="col col-12 col-lg-8">
+     <div class="home-strong-areas-tabs tab-content">
+
+<div class="col col-12 p-0 wow fadeIn" data-wow-delay="0s">
+    <div class="unicorn-intro">
+    Just like an architect needs to understand engineering principles in load bearing or material mechanics, I needed to understand how my work would be implemented to make sure that my work was always rooted in reality.
+    </div>
+
+        <p style="margin-bottom: 15px; font-size: 20px;">
+        I trained myself extensively in hands-on front-end programming and, as a result, my skillset's range is wider than the average designer (I'm often called a 🦄). I've gained a more comprehensive insight into what goes on in the development process, and more importantly, I'm able to have deeper conversations with engineers without getting lost in [code] translation.</p>
+
+
+<style>
+    .full-stack-lifecycle-diagram .portfolio-grid.work-1col li{
+        background-color: rgba(0,0,0,0.8)!important;
     }
+        .full-stack-lifecycle-diagram .portfolio-grid.work-1col li,
+        .full-stack-lifecycle-diagram .portfolio-grid.work-1col ul,
+        .full-stack-lifecycle-diagram .portfolio-grid.gutter-large{
+        padding: 0px!important;
+        margin: 0px!important;
+    }
+
+
+
+
 
 .about .video-background-container {
     position: relative;
@@ -59,63 +79,39 @@ font-weight: 500 !important;
     padding: 80px 0 0 0;
 }
 
-/* .about .hero-statement .col{
-    border: 1px solid rgba(255,255,255,0.2);
-} */
 
 .about #home-hero-opener{
     background-repeat: no-repeat !important;
 }
-.breadcrumb-about-page{
-    font-size: 14px;
-    text-transform: uppercase;
-    color: rgba(255,255,255,0.7);
-    padding: 0px;
-    margin: 0 0 20px 0;
-}
 
-/*
-
-.row-for-hero-statement{border: 1px solid yellow;}
-#home-hero-opener .container{border: 1px solid green;}
-
-*/
 
   </style>
 
- <section id="unicorn" class="wow fadeIn section-with-border-top">
-  <div class="container">
-   <div class="row">
-
-
-    <div class="col col-12 col-lg-4 section-divider-numbered-02" style="flex-direction: column; justify-content: space-between!important;">
-        <div class="row" style="flex-direction: column;">
-            <div class="big-number">01</div>
-            <img src="<?= BASE_URL ?>about/brad-frost-tweet-03.png" style="max-width: 75%; margin-top: 30px;">
-        </div>
-            
-    </div>
-
-    <div class="col col-12 col-lg-8">
-     <div class="home-strong-areas-tabs tab-content">
-
-<div class="col col-12 p-0 wow fadeIn" data-wow-delay="0s">
-    <div class="unicorn-intro">
-    Just like an architect needs to understand engineering principles in load bearing or material mechanics, I needed to understand how my work would be implemented. 
-    </div>
-
-
-
-        <p style="margin-bottom: 15px; font-size: 20px;">I set out to learn how to code and, as a result, my skillset's range is wider than the average designer (I'm often called a 🦄). I've gained a more comprehensive insight into what goes on in the development process, and more importantly, I'm able to have deeper conversations with engineers without getting lost in [code] translation.</p>
-        <p style="margin-bottom: 15px; font-size: 20px;">Whether it's about asking the right questions about constraints, or negotiating tradeoffs that work well for everyone, I'm often able to get better outcomes in what I'm trying to achieve.</p>
-
-
-
 
     <div class="full-stack-lifecycle-diagram">
-        <img src="<?= BASE_URL ?>about/fs-designer-lifecycle-rev.png">
+    <ul class="portfolio-grid work-1col hover-option2 gutter-large w-100" style="position: relative; height: 757.984px;">
+        <li class="grid-sizer" style="position: absolute; left: 0%; top: 0px;"></li>
+        <li class="grid-item grid-item-double" style="position: absolute; left: 0%; top: 0px;"> 
+            <a href="<?= BASE_URL ?>images/endtoend-lifecycle-white.png" data-group="two-columns-zoom-animation" class="lightbox-group-gallery-item">
+            <figure> 
+                <div class="portfolio-img" style="background-color: ;">
+                <img src="<?= BASE_URL ?>images/endtoend-lifecycle-white.png" >
+                </div>
+                <figcaption>
+                    <div class="portfolio-hover-main text-center">
+                        <div class="portfolio-hover-box vertical-align-middle">
+                        <div class="portfolio-hover-content position-relative">
+                        <i class="ti-zoom-in text-white-2 fa-2x"></i>
+                        </div>
+                        </div>
+                    </div>
+                </figcaption>
+            </figure>
+            </a>
+        </li>
+    </ul>
     </div>
-    <div class="i-built-this-website">
+    <div class="col col-12 col-lg-9 col-md-12 i-built-this-website">
         <p>I built this website myself. I built it over a template and using this stack: PHP, CSS, Javascript, Bootstrap, SQL with PHPMyAdmin & Strapi</p>
     </div>
 </div>
@@ -138,10 +134,7 @@ font-weight: 500 !important;
                     <div class="big-number">02</div>
                     <div class="big-section-title">
                         <h4>My Toolkit</h4>
-                        <!-- <h6>Add Statemment - Nam metus dolor, facilisis nec commodo vitae, dignissim placerat sapien. Aliquam ac bibendum turpis. Donec vel pharetra tellus, facilisis egestas dolor. Fusce bibendum felis ut tempor blandit. Sed sagittis venenatis dui id semper. Suspendisse nec blandit lorem. Nam a lacus pretium, lacinia nunc non, dignissim ligula.</h6> -->
                     </div>
-
-                    <!-- <img src="<?= BASE_URL ?>about/uxe-venn-diagram.png"> -->
                 </div>
             </div>
 
@@ -162,7 +155,9 @@ font-weight: 500 !important;
                 <div class="row" style="flex-direction: column; column-gap: 20px; margin-left: 0px; margin-right: 0px;">
                     <div class="big-number text-white">03</div>
                     <div class="big-section-title text-white">
-                        <h4 class="text-white">Engineering Explorations</h4></div>
+                        <h4 class="text-white" style="margin-bottom: 10px;">Engineering Explorations</h4>
+                        <h6 class="text-white">Self-initiated projects to understand code at a granular level</h6>
+                    </div>
                 </div>
             </div>
         </div>

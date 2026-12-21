@@ -80,14 +80,15 @@ align-items: center;
             }
 
 
-.about #home-hero-opener{ 
+.about #home-hero-opener,
+.resume #home-hero-opener{ 
     overflow: hidden !important;
-    background-color: #000; 
+    /* background-color: #000;  */
     height: 60vh !important;
 }
 
 
-.resume #home-hero-opener   { background-color: #080e21; }
+
 .contact #home-hero-opener  { background-color: #080e21; }
 
 
@@ -136,7 +137,7 @@ align-items: center;
 }
 
 
-.resume #home-hero-opener,
+
 .contact #home-hero-opener {
     background-repeat: no-repeat !important;
     background-size: cover !important;

@@ -19,28 +19,23 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <!-- end header -->
 
 
-    <section id="home-hero-opener" class="position-relative p-0 wow" style="visibility: visible; ">
-        <!-- <div class="opacity-medium bg-black z-index-0"></div> -->
-        <div class="container h-100">
-            <div class="row h-100  p-0 tweaks-resume">
-                <div class="col col-12 col-lg-7 col-md-12 d-flex justify-content-center flex-column text-left text-md-start">
-                    <div class="home-hero-text-block">
-                        <div class="big-intro-text">
-                            <h1 class="lg-acw-60 md-w-70 lg-line-height-auto sm-w-100 sm-margin-15px-bottom">Résumé</h1>
-                        </div><!--big-intro-text-->
-                    </div>
-                </div><!-- cols-->
-                <!-- <div class="col col-12 col-lg-5 col-md-12 p-0  profile-pic-area"><img src="<?= BASE_URL ?>images/profile-pics/mmunoz-profile-bw-alpha.png"></div> -->
-            </div><!-- row-->
+ <section id="home-hero-opener" class="p-0 position-relative wow color-around-svg bg-static-gradients-03">
+    <div class="container h-100 hero-statement">
+        <div class="row h-100"> <!-- m-0 p-0-->
+        <div class="col col-12 col-md-10 d-flex flex-column resume-intro-text"> 
+            <div class="hero-statement">
+                <div class="breadcrumb-secondary-pages">Résumé</div>
+                <h1>I'm fluent in code.</h1>
+            </div>
         </div>
-
-
-    </section>
+        </div>
+    </div>
+  </section>
 
     
 
 <div id="anchor-00" class="anchor-wrapper">
-    <section id="resume-01" class="wow fadeIn section-with-border-top">
+    <section id="resume-01" class="wow fadeIn section-with-border-top" style="border: 0px;">
         <div class="container">
             <div class="row">
                 <div class="col col-12 col-lg-5 section-divider-numbered-02" style="flex-direction: column; justify-content: flex-start;">
@@ -74,7 +69,7 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
                         <details class="acc-07__item soft-skills"><!--open-->
                             <summary class="acc-07__q">
                                 <span class="start-arrow"><img src="<?= BASE_URL ?>images/resume-facts-opener-arrow.png"></span>
-                                I do my best wor when working in teams and I welcome my peers' criticism.</summary>
+                                I do my best work when working in teams. I welcome peers' criticism.</summary>
                             <div class="acc-07__a">
                                 <ul>
                                     <li>I'm a firm believer in leaving egos at the door and structuring a project's team based on the superpowers that each member brings to the table who is best at each of the tasks. The goal is to always set the team for success.</li>

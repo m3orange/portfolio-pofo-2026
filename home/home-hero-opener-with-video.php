@@ -18,7 +18,7 @@
     <div class="home-grid-top">
       <div class="text-block-01">M. Architecture • MFA Design</div>
       <div class="text-block-02">
-        <a href="#Contact" rel="nofollow ugc">hello@michellemunoz.design</a>
+        <a href="#Contact" rel="nofollow ugc" class="text-white">michellemunoz.design@gmail.com</a>
 <script>
     function OpenMail()
   {

@@ -49,7 +49,7 @@
         </div>
     </div>
     <div class="footer-big-words">
-        <img src="<?= BASE_URL ?>images/footer-big-name-02c.svg">
+        <img src="<?= BASE_URL ?>images/footer-big-name-03a.svg">
 
     </div>
 </footer>   

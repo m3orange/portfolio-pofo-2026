@@ -11,8 +11,6 @@
                     <video autoplay loop muted playsinline class="hero-video-cb must-be-confidential">
                         <source src="http://www.m3orange.com/portfolio/portfolio-assets/videos/about/working-in-vuetify.mp4" type="video/mp4">
                     </video>
-
-
                 </div>
 
                 <!-- Right Block ---->
@@ -21,7 +19,7 @@
                     data-wow-delay="0.2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeIn;">
                     <h5 class="font-weight-600 header-font text-white">Faster Design<>Code Translation</h5>
                     <p>
-                        Diving into Vuetify repos to see how global theming is structured, and how components are styled, to assess how may we streamline engineers' design-to-code translation process. The goal was to ensure parity and sitewide consistency, facilitate updates and deprecation, and to reduce technical and design debt.
+                        Diving into a Vuetify repo to understand the how the application is structured and how components are styled.
                     </p>
                 </div>
             </div>
@@ -29,6 +27,15 @@
 
 </section>
 
+<style>
+    .resume-text li{
+        list-style: disc !important;
+    }
+
+    .resume-text ol{
+        margin-left: 20px;  
+    }
+</style>
 
 <section class="wow eng-section">
 
@@ -42,9 +49,9 @@
                 <p>
                     Exploring automated consolidation of design system guidelines, by leveraging:
                     <ol>
-                        <li>Figma Code Connect - doing a 1:1 pairing of Figma components to their .vue counterparts</li>
+                        <li>Figma Code Connect - 1:1 pairing of Figma components to their .vue counterparts</li>
                         <li>Backlight - creating a live-code mirrored view of all components and patterns in production</li>
-                        <li>Storybook - automatic generation of each component’s stories to ensure documentation is always updated with each version shipped.</li>
+                        <li>Storybook - maintaining components' documentation updated through an automation with Storybook</li>
                     </ol>
                 </p>
             </div>
@@ -97,7 +104,7 @@
             <div class="col-12 col-xl-4 col-lg-6 padding-six-lr lg-padding-15px-lr text-left text-md-start resume-text"
                 data-wow-delay="0.2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeIn;">
                 <h5 class="font-weight-600 header-font text-white">Analysis Process</h5>
-                Roadmap of an exploration into understanding the impact of the design process in engineering implementation, and vice versa, and the development of processes that may help improve speed and accuracy.
+                Analysis to understand the intricasies in the design-to-code translation, and methods that can help reach parity faster. 
             </div>
 
             <!-- Right Block ---->

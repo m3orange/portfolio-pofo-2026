@@ -8,11 +8,309 @@
 <body class="home">
 
 
-    <!--?php include ROOT_PATH . 'includes/preline-mega-menu.php'; ?-->
-
     <?php include ROOT_PATH . 'includes/global-nav.php'; ?>
+<!-- 260922_0127 -->
+   
 
-    <?php include ROOT_PATH . 'home/home-hero-opener-with-video.php'; ?>
+<style>
+  .home-hero-gradient-01{
+    background: url(images/temp-home-hero-gradient-bgt-01.jpg);
+    background-size: cover;
+  }
+
+/* .portfolio-grid .grid-item figure:hover figcaption {
+  opacity: 1;
+  transition: all 0.3s ease 0s;
+  -webkit-transition: all 0.3s ease 0s;
+  -moz-transition: all 0.3s ease 0s;
+  -ms-transition: all 0.3s ease 0s;
+  -o-transition: all 0.3s ease 0s;
+} */
+
+</style>
+
+  <section id="home-hero-opener" class="p-0 position-relative bg-static-gradients-05 color-around-svg" style="visibility: visible; ">
+        <div id="hero-statement-wrapper" class="container-fluid h-100">
+          <div class="row h-100 m-0 p-0">
+            <div class="col col-12 col-xxl-9 col-xl-11 col-lg-12 d-flex justify-content-center flex-column text-left text-md-start">
+              <div class="hero-statement">
+                <div class="col col-12 col-xxl-8 col-xl-11 col-lg-12 sm-margin-20px-bottom statement-wrapper  wow fadeInUp" data-wow-delay="0.4s">
+                  <h1>I'm a senior product designer with a passion for <span class="hero-statement-emphasis">human-centered design, technology</span> and <span class="hero-statement-emphasis">usability.</span> I'm seeking a position in <span class="hero-text-emphasis">product design & engineering.</span></h1>
+                </div>
+              </div>
+              <!-- <div class="blurred-panel"></div> -->
+          </div>
+        </div>
+
+    <div class="home-grid-top">
+      <div class="text-block-01">M. Architecture • MFA Design</div>
+      <div class="text-block-02" style="display: flex; align-items: center; column-gap: 8px;">
+
+          <a href="https://www.linkedin.com/in/michellemunozdorna/" class="text-white" target="_blank">My LinkedIn</a>
+          <div class="arrow-external-link"><img src="<?= BASE_URL ?>images/arrow-link-external-white.png"/></div>
+
+      </div>
+      <div class="text-block-03">
+        <a href="#Contact" rel="nofollow ugc" class="text-white">michellemunoz.design@gmail.com</a>
+<script>
+    function OpenMail()
+  {
+     var name = "hello";
+     var at = "@";
+     var domain = "michellemunoz";
+     var dot = ".";
+     var tld = "design";
+     var address = name + at + domain + dot + tld;
+     location.href = "mailto:" + address;
+  }
+</script>
+
+      </div>
+    </div>
+
+    <div class="home-grid-bottom">
+      <div class="container">
+        <div class="col col-12 col-md-6 col-left">San Juan, Puerto Rico</div>
+        <div class="col col-12 col-md-6 col-right">18º28'00 N, 066º06'51 W</div>
+      </div>
+    </div>
+
+    <!-- <div class="homepage-hero-video">
+        <div id="video-container"></div>
+        <video autoplay="autoplay" muted="muted" loop="loop" playsinline>
+            <source src="https://m3orange.com/portfolio/portfolio-assets/animations/meshic-poly-anim-square-260921.mp4" type="video/mp4">
+        </video>
+    </div> -->
+    <!-- <div class="jumbo-name"><img src="<?= BASE_URL ?>images/footer-big-name-03b.svg"/></div> -->
+  </section>
+
+
+<style>
+
+.jumbo-name{
+    position: absolute;
+    z-index: 10;
+    /* border: 1px solid white; */
+    bottom: -40px;
+}
+.home-grid-top a{
+  text-decoration: none;
+  padding-bottom: 1px;
+}
+.home-grid-top a:hover, 
+.home-grid-top a:active {
+  color: #FFF!important;
+    padding-bottom: 1px;
+  border-bottom: 1px solid #FFF;
+}
+#home-hero-opener {
+    background-color: #000000f5;
+}
+.hero-statement{ z-index: 20;}
+
+#hero-statement-wrapper.container-fluid { /* border: 1px dashed rgb(255 196 0); */max-width: 90%; z-index: 1000;}
+
+#hero-statement-wrapper.container-fluid .col{padding: 0px;}
+
+.homepage-hero-video { 
+  position: absolute; 
+  top: 2%; 
+  right: 0%; 
+  z-index: 1;
+}
+
+.homepage-hero-video #video-container{
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-image: url("https://m3orange.com/portfolio/portfolio-assets/animations/meshic-poly-anim-square-260921.mp4");
+}
+
+.homepage-hero-video video{
+  /* position: absolute; */
+    position: relative;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  /* width: 100%;
+  height: 100%; It was stretching almost to viewport's edges. */ 
+  /* width: 1200px; */
+  height: auto;
+  object-fit: cover;
+
+}
+
+
+.hero-statement h1{font-size: 70px; line-height: 1.4em;}
+#home-hero-opener{    height: 100vh!important;}
+
+
+
+/* #FF0000 | RED | Extra Extra Large | .col-xxl | 1400px and beyond | Large Desktops */
+@media (min-width: 1400px) {
+    .hero-statement h1{
+      font-size: 70px; 
+      line-height: 1.4em;
+    }
+
+    #home-hero-opener{
+      height: 100vh!important;
+    }
+}
+
+/* #2596CA | BLUE | Extra Large | .col-xl  | 1200px to 1399px | Large Desktops */
+@media (min-width: 1200px) and (max-width: 1399px) {
+    .hero-statement h1{
+        font-size: 58px; 
+      line-height: 1.4em;
+    }
+
+    #home-hero-opener{
+      height: 80vh!important;
+    }
+    .homepage-hero-video video{
+      max-width: 800px;
+    }
+    
+    .homepage-hero-video { 
+      top: 16%;
+      left: 38%;
+    }
+
+}
+
+/* #FF7700 | ORANGE | Large | .col-lg  | 992px to 1199px | Laptops (?) */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hero-statement h1{
+        font-size: 58px; 
+        line-height: 1.4em;
+    }
+      #home-hero-opener{
+        height: 80vh!important;
+      }
+
+      .homepage-hero-video { 
+        bottom: 76%;
+        left: 25%;
+      }
+}
+
+/* ##7E1FD4 | PURPLE | Medium | .col-md | 768px to 991px | Tablets */
+@media (min-width: 768px) and (max-width: 991px) {
+      .hero-statement h1{
+        font-size: 46px; 
+        line-height: 1.4em;
+      }
+
+      #home-hero-opener{
+        height: 80vh!important;
+      }
+      .homepage-hero-video { 
+        bottom: 75%;
+        left: 27%;
+      }
+
+}
+
+
+/* #479A09 | GREEN | Extra Small (no infix – <576px) and Small (.col-sm - 576px up to 767px ) */
+@media (max-width: 767px) {
+
+      .hero-statement h1{
+          font-size: 34px; 
+          line-height: 1.4em;
+      }
+
+      #home-hero-opener{
+        height: 100vh!important;
+      }
+
+      .homepage-hero-video { 
+        top: 28%;
+        right: -13%;
+      }
+
+     .homepage-hero-video video{
+      max-width: 1000px;
+    }
+}
+
+/* ----------- 
+Specifically for tablets
+This is iPad Pro 10.5" 
+Source: https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
+----------- */
+
+/* Portrait and Landscape */
+@media only screen 
+  and (min-device-width: 834px) 
+  and (max-device-width: 1112px)
+  and (-webkit-min-device-pixel-ratio: 2) {
+
+}
+
+/* Landscape */
+/* Declare the same value for min- and max-width to avoid colliding with desktops */
+/* Source: https://medium.com/connect-the-dots/css-media-queries-for-ipad-pro-8cad10e17106*/
+@media only screen 
+  and (min-device-width: 1112px) 
+  and (max-device-width: 1112px) 
+  and (orientation: landscape) 
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .hero-statement h1{color: rgba(255,255,255,0.5); font-size: 57px;}
+}
+
+/* Portrait */
+/* Declare the same value for min- and max-width to avoid colliding with desktops */
+/* Source: https://medium.com/connect-the-dots/css-media-queries-for-ipad-pro-8cad10e17106*/
+@media only screen 
+  and (min-device-width: 834px) 
+  and (max-device-width: 834px) 
+  and (orientation: portrait) 
+  and (-webkit-min-device-pixel-ratio: 2) {
+        .hero-statement h1{color: rgba(255,255,255,0.2); font-size: 50px;}
+
+}
+
+
+
+
+
+    /* #FF0000 | RED | Extra Extra Large | .col-xxl | 1400px and beyond | Large Desktops */
+    @media (min-width: 1400px) {
+    }
+
+    /* #2596ca | BLUE | Extra Large | .col-xl  | 1200px to 1399px | Large Desktops */
+    @media (min-width: 1200px) and (max-width: 1399px) {
+    }
+
+    /* #FF7700 | ORANGE | Large | .col-lg  | 992px to 1199px | Laptops (?) */
+    @media (min-width: 992px) and (max-width: 1199px) {
+    }
+
+    /* #7e1fd4 | PURPLE | Medium | .col-md | 768px to 991px | Tablets */
+    @media (min-width: 768px) and (max-width: 991px) {
+    }
+
+    /* #479a09 | GREEN | Extra Small (no infix – <576px) and Small (.col-sm - 576px up to 767px ) */
+    @media (max-width: 767px) {
+    }
+
+
+
+
+
+</style>
+
+
+
 
 
     <?php include ROOT_PATH . 'home/home-accordion-intro.php'; ?>
@@ -40,63 +338,23 @@
     font-family: var(--alt-text-2)!important;
   }
 
-
-
-  
 </style>
 
 
-  <div id="anchor-04" class="anchor-wrapper">
-    <section id="home-ux-process-timeline" class="wow padding-90px-top md-padding-50px-top sm-padding-30px-top section-with-border-top">
-      <!-- start filter content -->
-      <div class="container-fluid padding-five-lr md-padding-30px-lr my-process-intro">
-        <div class="row" style="row-gap:40px;">
-          <div class="col col-12 col-lg-4 section-divider-numbered-02 p-0">
-            <div class="big-number text-white">03</div>
-            <div class="big-section-title">
-              <h4 class="text-white">My Process</h4>
-            </div>
-          </div>
-
-        </div>
-        <div class="row">
-          <div class="col-12 col-xxl-3 col-xl-3 col-lg-12 p-0" style="display: flex; flex-direction: column; justify-content: center;">
-            <div class="topic-cards padding-50px-right">
-            <h6 class="font-weight-700 alt-font-2 margin-10px-bottom">
-              Vestibulum ante ipsum primis in faucibus orci luctus 
-            </h6>
-
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec pulvinar, quam sed mollis elementum, nisi magna faucibus odio, nec sodales nunc nunc sed mi. Vestibulum massa arcu, efficitur in semper ut, tempus id risus. </p>
-
-              <p>Add caption explaining that these we done in collaboration with other team members.</p>
-            </div>
-          </div>
-          <div class="col-12 col-xxl-9 col-xl-9 col-lg-12 px-3">
-  <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1238139494?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=0&amp;muted=1&amp;loop=1" frameborder="0" allow="fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="UX Process"></iframe></div>
-          <script src="https://player.vimeo.com/api/player.js"></script>
-          </div>
-
-        </div>
-      </div>
-      <!-- end filter content -->
-    </section>
-  </div>
-
-    <div id="anchor-05" class="anchor-wrapper">
-    <section id="home-projects-grid-01"
-      class="wow fadeIn padding-90px-top md-padding-50px-top sm-padding-30px-top section-with-border-top">
+    <div id="anchor-02" class="anchor-wrapper">
+    <section id="home-projects-grid-01" class="wow fadeIn padding-90px-top md-padding-50px-top sm-padding-30px-top section-with-border-top">
       <!-- start filter content -->
       <div class="container-fluid padding-five-lr md-padding-30px-lr">
         <div class="row" style="row-gap:40px;">
           <div class="col col-12 col-lg-4 section-divider-numbered-02 p-0">
-            <div class="big-number text-white">04</div>
+            <div class="big-number text-white">02</div>
             <div class="big-section-title">
               <h4 class="text-white">Featured Work</h4>
             </div>
           </div>
           <div class="col-12 px-3 p-md-0">
             <div class="filter-content overflow-hidden">
-              <ul class="portfolio-grid work-2col hover-option2 gutter-medium">
+              <ul class="portfolio-grid work-2col hover-option2 gutter-large">
                 <li class="grid-sizer"></li>
                 <!-- start portfolio item -->
                 <li class="grid-item wow fadeIn last-paragraph-no-margin" data-wow-delay="0.2s">

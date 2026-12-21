@@ -87,7 +87,7 @@
                 </ul>
                 <div class="category">Agile Process</div>
                 <ul>
-                    <li>Jira Tickets, User Stories, Confluence Documentation, Acceptance Criteria, Quality Assurance, Backlogs</li>
+                    <li>Jira Tickets, User Stories, Linear, Confluence Documentation, Acceptance Criteria, Quality Assurance, Backlogs</li>
                     <li>Daily Stand-Ups, Sprints & Epics, Grooming, Story Points, Retrospectives, Post-Mortems</li>
                     <li>Git Repos, Branches, Pull Requests & Merging, Deployment Processes</li>
                 </ul>
@@ -116,7 +116,7 @@
                     <li>Adobe Studio | Photoshop, Illustrator, InDesign, XD, etc.</li>
                     <li>Video | After Effects, Premiere, Avid, Media 100</li>
                     <li>Microsoft Enterprise & Google Cloud Services</li>
-                    <li>AI | ChatGPT, Claude, Replit, Descript, Midjourney</li>
+                    <li>AI | Claude, Replit, Descript, ChatGPT, Midjourney</li>
                     <li>GIS | ESRI ArcGIS, Mapbox, QGIS, Carto, Felt</li>
                 </ul>
 
