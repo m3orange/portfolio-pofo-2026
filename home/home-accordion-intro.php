@@ -2,10 +2,10 @@
 
 
 <div id="anchor-01" class="anchor-wrapper">
-   <section id="big-section-title-opener" class="wow fadeIn" style="visibility: visible;  padding-bottom: 0px;"> <!--section-with-border-top-->
+   <section id="big-section-title-opener" style="visibility: visible;  padding-bottom: 0px;"> <!--section-with-border-top-->
       <div class="container">
          <div class="row">
-            <div class="col col-12 col-lg-4 section-divider-numbered-02 p-0">
+            <div class="col col-12 col-lg-4 section-divider-numbered-02 p-0 text-white">
             <div class="big-number">01</div>
             <div class="big-section-title">
               <h4>In a Nutshell</h4>
@@ -13,20 +13,22 @@
           </div>
             <div class="col col-12 col-lg-8">
                <div class="big-section-title-opener">
-                  <h4 class="font-weight-500 text-black">I'm a Senior Product Designer with 20+ years of experience transforming complex data and workflows into intuitive, user-centered experiences that drive meaningful impact. </h4>
+                  <h4 class="font-weight-500 text-white">I'm a Senior Product Designer with 20+ years of experience transforming complex data and workflows into intuitive, user-centered experiences that drive meaningful impact. </h4>
                </div>
             </div>
          </div>
       </div>
    </section>
 
-   <section class="nutshell-sections">
+   <section class="nutshell-sections wow fadeIn" style="animation-name: fadeIn" data-wow-delay="0.4s">
+
+
       <div class="container">
          <div class="row">
             <div class="col col-12 col-xl-5">
                <div class="panel-group accordion-style1 home-nutshell-text-area">
                   <div class="margin-10px-bottom card-number">[01]</div>
-                  <h5>I bring expertise across the end-to-end product process</h5>
+                  <h4>I bring expertise across the end-to-end product process</h4>
                   <h6>
                   <ul><li>From deep user research and design thinking, to partnering with cross-functional teams to balance user needs, business goals, brand cohesion, and technical feasibility.  </li></ul>
                   </h6>  
@@ -37,10 +39,10 @@
                   <ul class="portfolio-grid work-1col hover-option2 gutter-large w-100" style="position: relative; height: 757.984px;">
                   <li class="grid-sizer" style="position: absolute; left: 0%; top: 0px;"></li>
                   <li class="grid-item grid-item-double" style="background: none !important; position: absolute; left: 0%; top: 0px;"> 
-                     <a href="<?= BASE_URL ?>images/endtoend-lifecycle-white.png" data-group="two-columns-zoom-animation" class="lightbox-group-gallery-item">
+                     <a href="<?= BASE_URL ?>images/endtoend-lifecycle-white-text-with-bg.jpg" data-group="two-columns-zoom-animation" class="lightbox-group-gallery-item">
                         <figure> 
                            <div class="portfolio-img" style="background-color: ;">
-                           <img src="<?= BASE_URL ?>images/endtoend-lifecycle.png" >
+                           <img src="<?= BASE_URL ?>images/endtoend-lifecycle-white-text.png" >
                            </div>
                            <figcaption>
                               <div class="portfolio-hover-main text-center">
@@ -60,15 +62,15 @@
             </div>
          </div>
       </div>
-   </section>
 
-   <section class="nutshell-sections">
+
+
          <div class="container">
             <div class="row">
                <div class="col col-12 col-xl-5">
                   <div class="panel-group accordion-style1 home-nutshell-text-area">
                      <div class="margin-10px-bottom card-number">[02]</div>
-                     <h5>I rely on a methodical process guided by design thinking </h5>
+                     <h4>I rely on a methodical process guided by design thinking </h4>
                      <h6>
                      <ul>
                         <li>I think like a detective: I gather insight on users' needs and challenges, business goals, technical constraints and other relevant insight, and use design thinking to understand context and uncover areas of opportunities.</li> 
@@ -92,15 +94,15 @@
                </div>
             </div>
          </div>
-   </section>
 
-   <section class="nutshell-sections">
+
+
       <div class="container">
          <div class="row">
             <div class="col col-12 col-xl-5">
                <div class="panel-group accordion-style1 home-nutshell-text-area">
                <div class="margin-10px-bottom card-number">[03]</div>
-               <h5>I thrive at the intersection of design and engineering</h5>
+               <h4>I thrive at the intersection of design and engineering</h4>
                <h6>
                <ul><li>With extensive hands-on front-end coding experience, I have a strong grasp of how technology shapes design and vice versa. This knowledge also allows me to act as a translator in conversations with engineering to ensure nothing is lost in (code) translation. </li></ul>
                </h6> 
@@ -114,7 +116,7 @@
             </div>
 
             <div class="col col-12 col-xl-7">
-               <div class="home-nutshell-media-area" style="background-color: rgb(77 77 77);">
+               <div class="home-nutshell-media-area" style="background-color: #2C2C2C;">
                     <video style="width: 95%;" autoplay loop muted playsinline class="hero-video-cb must-be-confidential">
                         <source src="http://www.m3orange.com/portfolio/portfolio-assets/videos/about/working-in-vuetify.mp4" type="video/mp4">
                     </video>
@@ -123,15 +125,15 @@
             </div>
          </div>
       </div>
-   </section>
 
-   <section class="nutshell-sections">
+
+
          <div class="container">
             <div class="row">
                <div class="col col-12 col-xl-5">
                   <div class="panel-group accordion-style1 home-nutshell-text-area">
                      <div class="margin-10px-bottom card-number">[04]</div>
-                     <h5>Prior to working in UX, I led a successful multidisciplinary practice in print, brand design and advertising.</h5>  
+                     <h4>Prior to working in UX, I led a successful multidisciplinary practice in print, brand design and advertising.</h4>  
                   </div>
                </div>
                <div class="col col-12 col-xl-7">
@@ -141,6 +143,9 @@
                </div>
             </div>
          </div>
+
+
+
    </section>
 </div>
 <!--

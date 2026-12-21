@@ -69,6 +69,8 @@ iFrame Only:  https://codyhouse.co/app/components/demo/demo-mega-site-navigation
                                 </div>
                             </li><!--mega-nav__item js-mega-nav__item-->
 
+                            <li class="mega-nav__item"><a href="<?= BASE_URL ?>about.php" class="mega-nav__control" title="Design<>Code">LinkedIn</a></li>
+                            <li class="mega-nav__item"><a href="<?= BASE_URL ?>about.php" class="mega-nav__control" title="Design<>Code">Contact</a></li>
                         </ul>
                     </div><!--mega-nav__nav-inner-->
                 </div><!--mega-nav__nav js-mega-nav__nav-->

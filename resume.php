@@ -40,7 +40,7 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
             <div class="row">
                 <div class="col col-12 col-lg-5 section-divider-numbered-02" style="flex-direction: column; justify-content: flex-start;">
                     <div class="polaroid-area">
-                        <img src="<?= BASE_URL ?>images/profile-pics/mmunoz-profile-duotone-orange-3.jpg"/>
+                        <img src="<?= BASE_URL ?>images/profile-pics/mmunoz-profile-bw-alpha.png"/>
                     </div>
 
                 </div>

@@ -12,61 +12,24 @@
 <!-- 260922_0127 -->
    
 
-<style>
-  .home-hero-gradient-01{
-    background: url(images/temp-home-hero-gradient-bgt-01.jpg);
-    background-size: cover;
-  }
-
-/* .portfolio-grid .grid-item figure:hover figcaption {
-  opacity: 1;
-  transition: all 0.3s ease 0s;
-  -webkit-transition: all 0.3s ease 0s;
-  -moz-transition: all 0.3s ease 0s;
-  -ms-transition: all 0.3s ease 0s;
-  -o-transition: all 0.3s ease 0s;
-} */
-
-</style>
-
-  <section id="home-hero-opener" class="p-0 position-relative bg-static-gradients-05 color-around-svg" style="visibility: visible; ">
+<!--?php include ROOT_PATH . 'home/home-hero-opener.php'; ?-->
+        
+  <section id="home-hero-opener" class="p-0 position-relative color-around-svg" style="visibility: visible; z-index: 10; ">
         <div id="hero-statement-wrapper" class="container-fluid h-100">
           <div class="row h-100 m-0 p-0">
             <div class="col col-12 col-xxl-9 col-xl-11 col-lg-12 d-flex justify-content-center flex-column text-left text-md-start">
               <div class="hero-statement">
-                <div class="col col-12 col-xxl-8 col-xl-11 col-lg-12 sm-margin-20px-bottom statement-wrapper  wow fadeInUp" data-wow-delay="0.4s">
-                  <h1>I'm a senior product designer with a passion for <span class="hero-statement-emphasis">human-centered design, technology</span> and <span class="hero-statement-emphasis">usability.</span> I'm seeking a position in <span class="hero-text-emphasis">product design & engineering.</span></h1>
+                <div class="col col-12 col-xxl-8 col-xl-11 col-lg-12 sm-margin-20px-bottom statement-wrapper">
+                  <div class="fpo-text-box">
+                    <img src="images/fpo/fpo-hero-text-02.png" />
+                  </div>
+
                 </div>
               </div>
               <!-- <div class="blurred-panel"></div> -->
           </div>
         </div>
 
-    <div class="home-grid-top">
-      <div class="text-block-01">M. Architecture • MFA Design</div>
-      <div class="text-block-02" style="display: flex; align-items: center; column-gap: 8px;">
-
-          <a href="https://www.linkedin.com/in/michellemunozdorna/" class="text-white" target="_blank">My LinkedIn</a>
-          <div class="arrow-external-link"><img src="<?= BASE_URL ?>images/arrow-link-external-white.png"/></div>
-
-      </div>
-      <div class="text-block-03">
-        <a href="#Contact" rel="nofollow ugc" class="text-white">michellemunoz.design@gmail.com</a>
-<script>
-    function OpenMail()
-  {
-     var name = "hello";
-     var at = "@";
-     var domain = "michellemunoz";
-     var dot = ".";
-     var tld = "design";
-     var address = name + at + domain + dot + tld;
-     location.href = "mailto:" + address;
-  }
-</script>
-
-      </div>
-    </div>
 
     <div class="home-grid-bottom">
       <div class="container">
@@ -82,10 +45,105 @@
         </video>
     </div> -->
     <!-- <div class="jumbo-name"><img src="<?= BASE_URL ?>images/footer-big-name-03b.svg"/></div> -->
+
+        
+        <!-- <div class="blob-vector-01"></div> -->
   </section>
+<!-- <div class="animated-gradient-layer"></div> -->
+  <div class="static-bg bg-static-gradients-11"></div>
 
 
 <style>
+
+  .fpo-text-box{
+    padding: 40px;
+    border: 1px solid rgba(255,255,255,1.0);
+    width: 70%;
+  }
+
+  .static-bg{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+  }
+
+  .blob-vector-01{
+    background: url(images/vectors/blob.svg);
+    background-size: cover;
+    z-index: 10;
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 100%;
+    height: 100%;
+        mix-blend-mode: overlay;
+        opacity: 0.5;
+}
+
+
+  .home-hero-gradient-01{
+    background: url(images/temp-home-hero-gradient-bgt-01.jpg);
+    background-size: cover;
+  }
+
+    .animated-gradient-layer {
+background: linear-gradient(225deg, #1c1c1c 0%, #555454 50%);
+    background-size: 100% 100%;
+    animation: gradient-shift 10s ease alternate infinite;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    z-index: 3;
+    left: 0px;
+    mix-blend-mode: multiply;
+    /* backdrop-filter: blur(10px); */
+    opacity: 0.2;
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/*
+
+.animated-gradient-layer-02 {
+  position: relative;
+  background: linear-gradient(222deg, #360033 0%, #0b8793 50%, #d4145a 100%);
+  background-size: 200% 200%;
+  animation: gradient-slide 11s ease alternate infinite;
+  overflow: hidden;
+      position: absolute;
+    top: 0px;
+    z-index: 3;
+    left: 0px;
+    mix-blend-mode: multiply;
+}
+
+.animated-gradient-layer-02::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  filter: contrast(120%) brightness(100%);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='1'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+@keyframes gradient-slide {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 0%; }
+}
+
+*/
+
 
 .jumbo-name{
     position: absolute;
@@ -103,9 +161,7 @@
     padding-bottom: 1px;
   border-bottom: 1px solid #FFF;
 }
-#home-hero-opener {
-    background-color: #000000f5;
-}
+/* #home-hero-opener {background-color: #000000f5;} */
 .hero-statement{ z-index: 20;}
 
 #hero-statement-wrapper.container-fluid { /* border: 1px dashed rgb(255 196 0); */max-width: 90%; z-index: 1000;}

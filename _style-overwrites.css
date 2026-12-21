@@ -766,10 +766,16 @@ height: 200px; */
 .big-section-title-opener h5,
 .big-section-title-opener h6{
      font-weight: 500 !important;
-
-
     line-height: 1.1em !important;
-    color: #000 !important;
+
+}
+
+
+.section-divider-numbered-02 .big-number,
+.home .big-number,
+.home .big-section-title h4,
+.big-section-title-opener h4{
+    color: #FFF!important;
 }
 
 
@@ -1035,15 +1041,6 @@ add red
 }
 
 
-.nutshell-sections h5{
-    margin: 0px !important;
-    color: #000;
-    font-weight: 500 !important;
-    line-height: 1.15em !important;
-    font-family: var(--alt-text-2) !important;
-    padding:0 0 8px 0;
-    font-size: 28px !important;
-}
 
 .intro-example-02 .accordion-style1 h6 {
     margin-left: 22px;
@@ -4556,6 +4553,7 @@ background-color: var(--brutalist-orange);
     border: 1px solid rgba(0,0,0,0.4);
     min-height: 600px;
     row-gap: 6px;
+
     }
 
     .home-nutshell-media-area, .home-nutshell-text-area{
@@ -4578,11 +4576,34 @@ background-color: var(--brutalist-orange);
     margin-bottom: 18px!important;
 }
 
-.nutshell-sections .col{
-    padding-left: 6px;
-    padding-right: 6px;
+
+.nutshell-sections .container{
+    max-width: 75%!important;
+    margin-bottom: 80px;
+        background-color: rgba(247,246,242,1.0);
+
 }
 
+#anchor-01{
+    background-color: #333;
+}
+
+
+.nutshell-sections .col{
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.nutshell-sections h4{
+    margin: 0px !important;
+    color: #000;
+    font-weight: 500 !important;
+    line-height: 1em !important;
+    font-family: var(--alt-text-2) !important;
+    padding:0 0 8px 0;
+    font-size: 36px !important;
+        padding-right: 30%;
+}
 
 
 
@@ -4590,15 +4611,17 @@ background-color: var(--brutalist-orange);
 /* Hover state in images opening in lightboxes */
 
 .home-nutshell-media-area{
-
-    padding: 20px;
-    background-color: rgba(0, 0, 0, .15); /* Background color before hovering (behind image). */
+    /* padding: 20px; */
+    background-color: #2C2C2C;
+    /* background-color: rgba(0, 0, 0, .15);  */
+        /* Background color before hovering (behind image). */
     align-items: center;
 }
 
 
 .hover-color:hover {
-background-color: rgba(0, 0, 0, 0.9); /* Background on hover (behind magnifier icon). */
+/* background-color: rgba(0, 0, 0, .8); */
+ /* Background on hover (behind magnifier icon). */
 }
 
 .nutshell-sections .hover-color:hover img{
@@ -4613,11 +4636,11 @@ background-color: rgba(0, 0, 0, 0.9); /* Background on hover (behind magnifier i
     -o-filter:        blur(1px);
   filter:             blur(1px)!important;
   opacity: .5;
-  transform:            scale(1.1,1.1);
+  /* transform:            scale(1.1,1.1);
     -webkit-transform:  scale(1.1,1.1);
     -moz-transform:     scale(1.1,1.1);
     -ms-transform:      scale(1.1,1.1);
-    -o-transform:       scale(1.1,1.1);
+    -o-transform:       scale(1.1,1.1); */
   transition: all 0.3s ease 0s;
     -webkit-transition: all 0.3s ease 0s;
     -moz-transition: all 0.3s ease 0s;
@@ -4637,33 +4660,7 @@ background-color: rgba(0, 0, 0, 0.9); /* Background on hover (behind magnifier i
 
 
 
- .bg-static-gradients-01{
-    background-image:  url("images/bg-gradients/static-grads-reds-01.jpg");
-    background-size: cover;
- }
 
-  .bg-static-gradients-02{
-    background-image:  url("images/bg-gradients/static-grads-reds-02.jpg");
-    background-size: cover;
- }
-
-
-  .bg-static-gradients-03{
-    background-image:  url("images/bg-gradients/static-grads-reds-03.jpg");
-    background-size: cover;
- }
-
-
-  .bg-static-gradients-04{
-    background-image:  url("images/bg-gradients/static-grads-grainwash-01d.jpg");
-    background-size: cover;
- }
-
-
-  .bg-static-gradients-05{
-    background-image:  url("images/bg-gradients/static-grads-grainwash-03a.jpg");
-    background-size: cover;
- }
 
 
 .resume-intro-text,

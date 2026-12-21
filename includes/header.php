@@ -106,7 +106,7 @@
         <script src="<?= BASE_URL ?>js/email-obfuscation.js" defer></script>
     <link rel="stylesheet" href="<?= BASE_URL ?>_guides-02.css?v=0818" /> 
     -->
-    
+     <link rel="stylesheet" href="<?= BASE_URL ?>home-hero-treatments.css?v=0818" />
     <link rel="stylesheet" href="<?= BASE_URL ?>_style-overwrites.css?v=0818" />
     <link rel="stylesheet" href="<?= BASE_URL ?>__mobile-overwrites.css?v=0818" />
 

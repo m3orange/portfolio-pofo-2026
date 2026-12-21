@@ -52,7 +52,11 @@
   </section>
 
 
+  </div>
+
 <style>
+
+
 
   .blurred-panel{ 
 background-color: rgb(255 255 255 / 39%);

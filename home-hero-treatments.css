@@ -1,0 +1,63 @@
+ .bg-static-gradients-01{
+    background-image:  url("images/bg-gradients/static-grads-reds-01.jpg");
+    background-size: cover;
+ }
+
+  .bg-static-gradients-02{
+    background-image:  url("images/bg-gradients/static-grads-reds-02.jpg");
+    background-size: cover;
+ }
+
+
+  .bg-static-gradients-03{
+    background-image:  url("images/bg-gradients/static-grads-reds-03.jpg");
+    background-size: cover;
+ }
+
+
+  .bg-static-gradients-04{
+    background-image:  url("images/bg-gradients/static-grads-grainwash-01d.jpg");
+    background-size: cover;
+ }
+
+
+  .bg-static-gradients-05{
+    background-image:  url("images/bg-gradients/static-grads-grainwash-03a.jpg");
+    background-size: cover;
+ }
+
+ 
+
+   .bg-static-gradients-06{
+    background-image:  url("images/bg-gradients/floating-abstracts-01.png");
+    background-size: 150%;
+ }
+
+    .bg-static-gradients-07{
+    background-image:  url("images/bg-gradients/floating-abstracts-02.jpg");
+    background-size: cover;
+ }
+
+    .bg-static-gradients-08{
+    background-image:  url("images/bg-gradients/floating-abstracts-03.png");
+    background-size: cover;
+ }
+
+    .bg-static-gradients-09{
+    background-image:  url("images/bg-gradients/floating-abstracts-04.png");
+    background-size: cover;
+ }
+
+    .bg-static-gradients-10{
+    background-image:  url("images/bg-gradients/floating-abstracts-05.png");
+    background-size: cover;
+ }
+ 
+
+     .bg-static-gradients-11{
+    background-image:  url("images/bg-gradients/floating-abstracts-06.jpg");
+    background-size: cover;
+    background-position-x: left;
+    background-position-y: bottom;
+ }
+ 
