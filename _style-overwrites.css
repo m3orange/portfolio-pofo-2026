@@ -718,7 +718,7 @@ height: 200px; */
 .big-section-title h4, 
 .big-section-title h5,
 .big-section-title h6 {
-    font-family: var(--alt-text-2)!important;
+    font-family: var(--archivo-headers-01);
     /* font-size: 32px; */
     line-height: 1em!important;
     font-weight: 500!important;
@@ -4599,7 +4599,7 @@ background-color: var(--brutalist-orange);
     color: #000;
     font-weight: 500 !important;
     line-height: 1em !important;
-    font-family: var(--alt-text-2) !important;
+    font-family:  var(--archivo-headers-01)!important;
     padding:0 0 8px 0;
     font-size: 36px !important;
         padding-right: 30%;

@@ -68,12 +68,6 @@
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>     
 
 
-    <!-- Needed by preline mega menu-->
-
-  <link rel="stylesheet" href="<?= BASE_URL ?>preline-mega-menu/main.min.css">
-
-
-
 
     <!-- Needed by Bootstrap tooltips - End -->
 
@@ -92,20 +86,17 @@
     <link href="https://fonts.cdnfonts.com/css/neue-haas-grotesk-display-pro?styles=82961,82962,82965,82966,82963,82964,82959,82960" rel="stylesheet">
                 
 
+    <!-- Needed by Hinge navigation -->
+    <link rel="stylesheet" href="<?= BASE_URL ?>hinge-framer-assets/framer-hinge-styles.css" /> 
+
     <!--[if IE]>
             <script src="js/html5shiv.js"></script>
         <![endif]-->
 
     <link rel="stylesheet" href="<?= BASE_URL ?>_atyp-display.css?v=0818" /> 
-    <link rel="stylesheet" href="<?= BASE_URL ?>___mega-menu-styles.css?v=0818" /> 
     <link rel="stylesheet" href="<?= BASE_URL ?>__video-embeds.css?v=0818" /> 
 
 
-
-    <!-- 
-        <script src="<?= BASE_URL ?>js/email-obfuscation.js" defer></script>
-    <link rel="stylesheet" href="<?= BASE_URL ?>_guides-02.css?v=0818" /> 
-    -->
      <link rel="stylesheet" href="<?= BASE_URL ?>home-hero-treatments.css?v=0818" />
     <link rel="stylesheet" href="<?= BASE_URL ?>_style-overwrites.css?v=0818" />
     <link rel="stylesheet" href="<?= BASE_URL ?>__mobile-overwrites.css?v=0818" />

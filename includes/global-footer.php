@@ -58,11 +58,6 @@
 
 
 
-<!-- Used by preline mega menu
-   <script src="<?= BASE_URL ?>preline-mega-menu/hs-unavailable-color-themes.js"></script>
-  <script src="<?= BASE_URL ?>preline-mega-menu/rendered.js"></script>
--->
-
     <!-- start scroll to top -->
     <a class="scroll-top-arrow" href="javascript:void(0);"><i class="ti-arrow-up"></i></a>
     <!-- end scroll to top  -->
@@ -72,12 +67,6 @@
 
 
     <!-- javascript libraries -->
-
-    <!--Begin: Mega Menu JS-->
-    <script src="<?= BASE_URL ?>mega-menu-codyhouse/iframe-min.js"></script> <!-- ver=x -->
-    <script src="<?= BASE_URL ?>mega-menu-codyhouse/util.js"></script> <!-- ver=x -->
-    <script src="<?= BASE_URL ?>mega-menu-codyhouse/mega-site-navigation.min.js"></script>
-    <!--End: Mega Menu JS-->
 
 
     <script type="text/javascript" src="<?= BASE_URL ?>js/theme-vendors.min.js"></script>
@@ -121,6 +110,10 @@
     <script type="text/javascript" src="<?= BASE_URL ?>js/justified-gallery.min.js"></script>
     <!--pie chart-->
     <script type="text/javascript" src="<?= BASE_URL ?>js/jquery.easypiechart.min.js"></script>
+    
+    <!-- Needed by the Hinge navigation -->
+    <script type="text/javascript" src="<?= BASE_URL ?>hinge-framer-assets/framer-hinge-scripts.js"></script>
+
     <!-- retina -->
     <script type="text/javascript" src="<?= BASE_URL ?>js/retina.min.js"></script>
     <!-- revolution -->
