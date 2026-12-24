@@ -1,0 +1,273 @@
+
+ .seeking-text {
+      font-family: var(--alt-text-2);
+      font-size: 40px;
+      color: #FFF;
+      margin-top: 80px !important;
+    }
+
+  .static-bg {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+   .home-hero-gradient-01 {
+      background: url(images/temp-home-hero-gradient-bgt-01.jpg);
+      background-size: cover;
+    }
+
+    .animated-gradient-layer {
+      background: linear-gradient(225deg, #1c1c1c 0%, #555454 50%);
+      background-size: 100% 100%;
+      animation: gradient-shift 10s ease alternate infinite;
+      overflow: hidden;
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0px;
+      z-index: 10;
+      left: 0px;
+      mix-blend-mode: multiply;
+      /* backdrop-filter: blur(10px); */
+      opacity: 1;
+    }
+
+      @keyframes gradient-shift {
+        0% {
+          background-position: 0% 50%;
+        }
+
+        50% {
+          background-position: 100% 50%;
+        }
+
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+    .home-grid-top a {
+      text-decoration: none;
+      padding-bottom: 1px;
+    }
+
+    .home-grid-top a:hover,
+    .home-grid-top a:active {
+      color: #FFF !important;
+      padding-bottom: 1px;
+      border-bottom: 1px solid #FFF;
+    }
+
+
+
+   .homepage-hero-video {
+      position: absolute;
+      top: 2%;
+      right: 0%;
+      z-index: 1;
+    }
+
+    .homepage-hero-video #video-container {
+      width: 100%;
+      height: 100%;
+      background-color: transparent;
+      position: relative;
+      top: 0;
+      left: 0;
+      z-index: 10;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-image: url("https://m3orange.com/portfolio/portfolio-assets/animations/meshic-poly-anim-square-260921.mp4");
+    }
+
+    .homepage-hero-video video {
+      /* position: absolute; */
+      position: relative;
+      top: 0;
+      left: 0;
+      z-index: 5;
+      /* width: 100%;
+    height: 100%; It was stretching almost to viewport's edges. */
+      /* width: 1200px; */
+      height: auto;
+      object-fit: cover;
+
+    }
+    #home-ux-process-timeline {
+      background-color: #4A4A4A;
+    }
+
+    .my-process-intro {
+      color: #FFF;
+      font-size: 21px;
+      line-height: 1.3em;
+      font-family: var(--ibm-sans-body-01)
+    }
+
+    .my-process-intro h6 {
+      font-size: 1.6em;
+      font-family: var(--archivo-headers-01);
+      line-height: 1.2em;
+      padding-right: 50px;
+      font-weight: 500 !important;
+      font-family: var(--alt-text-2) !important;
+    }
+
+     
+
+
+    .hero-statement h1 {
+      font-size: 70px;
+      line-height: 1.4em;
+    }
+
+    #home-hero-opener {
+      height: 100vh !important;
+    }
+
+
+    /* #FF0000 | RED | Extra Extra Large | .col-xxl | 1400px and beyond | Large Desktops */
+    @media (min-width: 1400px) {
+      .hero-statement h1 {
+        font-size: 70px;
+        line-height: 1.4em;
+      }
+
+      #home-hero-opener {
+        height: 100vh !important;
+      }
+    }
+
+    /* #2596CA | BLUE | Extra Large | .col-xl  | 1200px to 1399px | Large Desktops */
+    @media (min-width: 1200px) and (max-width: 1399px) {
+      .hero-statement h1 {
+        font-size: 58px;
+        line-height: 1.4em;
+      }
+
+      #home-hero-opener {
+        height: 80vh !important;
+      }
+
+      .homepage-hero-video video {
+        max-width: 800px;
+      }
+
+      .homepage-hero-video {
+        top: 16%;
+        left: 38%;
+      }
+
+    }
+
+    /* #FF7700 | ORANGE | Large | .col-lg  | 992px to 1199px | Laptops (?) */
+    @media (min-width: 992px) and (max-width: 1199px) {
+      .hero-statement h1 {
+        font-size: 58px;
+        line-height: 1.4em;
+      }
+
+      #home-hero-opener {
+        height: 80vh !important;
+      }
+
+      .homepage-hero-video {
+        bottom: 76%;
+        left: 25%;
+      }
+    }
+
+    /* ##7E1FD4 | PURPLE | Medium | .col-md | 768px to 991px | Tablets */
+    @media (min-width: 768px) and (max-width: 991px) {
+      .hero-statement h1 {
+        font-size: 46px;
+        line-height: 1.4em;
+      }
+
+      #home-hero-opener {
+        height: 80vh !important;
+      }
+
+      .homepage-hero-video {
+        bottom: 75%;
+        left: 27%;
+      }
+
+    }
+
+
+    /* #479A09 | GREEN | Extra Small (no infix – <576px) and Small (.col-sm - 576px up to 767px ) */
+    @media (max-width: 767px) {
+
+      .hero-statement h1 {
+        font-size: 34px;
+        line-height: 1.4em;
+      }
+
+      #home-hero-opener {
+        height: 100vh !important;
+      }
+
+      .homepage-hero-video {
+        top: 28%;
+        right: -13%;
+      }
+
+      .homepage-hero-video video {
+        max-width: 1000px;
+      }
+    }
+
+    /* ----------- 
+  Specifically for tablets
+  This is iPad Pro 10.5" 
+  Source: https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
+  ----------- */
+
+    /* Portrait and Landscape */
+    @media only screen and (min-device-width: 834px) and (max-device-width: 1112px) and (-webkit-min-device-pixel-ratio: 2) {}
+
+    /* Landscape */
+    /* Declare the same value for min- and max-width to avoid colliding with desktops */
+    /* Source: https://medium.com/connect-the-dots/css-media-queries-for-ipad-pro-8cad10e17106*/
+    @media only screen and (min-device-width: 1112px) and (max-device-width: 1112px) and (orientation: landscape) and (-webkit-min-device-pixel-ratio: 2) {
+      .hero-statement h1 {
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 57px;
+      }
+    }
+
+    /* Portrait */
+    /* Declare the same value for min- and max-width to avoid colliding with desktops */
+    /* Source: https://medium.com/connect-the-dots/css-media-queries-for-ipad-pro-8cad10e17106*/
+    @media only screen and (min-device-width: 834px) and (max-device-width: 834px) and (orientation: portrait) and (-webkit-min-device-pixel-ratio: 2) {
+      .hero-statement h1 {
+        color: rgba(255, 255, 255, 0.2);
+        font-size: 50px;
+      }
+
+    }
+
+
+
+
+
+    /* #FF0000 | RED | Extra Extra Large | .col-xxl | 1400px and beyond | Large Desktops */
+    @media (min-width: 1400px) {}
+
+    /* #2596ca | BLUE | Extra Large | .col-xl  | 1200px to 1399px | Large Desktops */
+    @media (min-width: 1200px) and (max-width: 1399px) {}
+
+    /* #FF7700 | ORANGE | Large | .col-lg  | 992px to 1199px | Laptops (?) */
+    @media (min-width: 992px) and (max-width: 1199px) {}
+
+    /* #7e1fd4 | PURPLE | Medium | .col-md | 768px to 991px | Tablets */
+    @media (min-width: 768px) and (max-width: 991px) {}
+
+    /* #479a09 | GREEN | Extra Small (no infix – <576px) and Small (.col-sm - 576px up to 767px ) */
+    @media (max-width: 767px) {}

@@ -14,25 +14,38 @@ $education = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <?php include ROOT_PATH . 'includes/header.php'; ?>
 
 <body class="resume">
-    <!-- start header -->
-    <?php include ROOT_PATH . 'includes/global-nav.php'; ?>
-    <!-- end header -->
+
+<!-- To be updated ---- Begin--->
+  <div class="hinge" id="hinge">
+    <?php include ROOT_PATH . 'includes/global-nav-new-hinge.php'; ?>
 
 
- <section id="home-hero-opener" class="p-0 position-relative wow color-around-svg bg-static-gradients-03">
-    <div class="container h-100 hero-statement">
-        <div class="row h-100"> <!-- m-0 p-0-->
-        <div class="col col-12 col-md-10 d-flex flex-column resume-intro-text"> 
-            <div class="hero-statement">
-                <div class="breadcrumb-secondary-pages">Résumé</div>
-                <h1>I'm fluent in code.</h1>
-            </div>
-        </div>
-        </div>
-    </div>
-  </section>
+
+        <!-- Each page's hero section---- Begin ---->
+        <main class="hinge__page">
+            <section id="home-hero-opener" class="p-0 position-relative wow color-around-svg bg-static-gradients-03">
+                <div class="container h-100 hero-statement">
+                    <div class="row h-100"> <!-- m-0 p-0-->
+                    <div class="col col-12 col-md-10 d-flex flex-column resume-intro-text"> 
+                        <div class="hero-statement">
+                            <div class="breadcrumb-secondary-pages">Résumé</div>
+                            <h1>Need a header here.</h1>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Each page's hero section---- End ---->
 
     
+  </div>
+<!-- To be updated ----End--->
+
+  <div id="pagetop"></div>
+
+
+
 
 <div id="anchor-00" class="anchor-wrapper">
     <section id="resume-01" class="wow fadeIn section-with-border-top" style="border: 0px;">

@@ -33,13 +33,6 @@
     <link rel="stylesheet" href="<?= BASE_URL ?>css/swiper.min.css"/>
 
 
-    <!-- Begin: Mega Menu-->
-    <link rel="stylesheet" href="<?= BASE_URL ?>mega-menu-codyhouse/reset.css">
-    <link rel="stylesheet" href="<?= BASE_URL ?>mega-menu-codyhouse/typography.css">
-    <link id="cd-base-part-1" rel="stylesheet" href="<?= BASE_URL ?>mega-menu-codyhouse/icons.css">
-    <link rel="stylesheet" href="<?= BASE_URL ?>mega-menu-codyhouse/mega-site-navigation.css">
-    <noscript><link rel="stylesheet" href="<?= BASE_URL ?>mega-menu-codyhouse/mega-site-navigation-downloaded.css"></noscript>
-
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <link rel="stylesheet" href="<?= BASE_URL ?>side-nav-toc/site.css" />
@@ -64,6 +57,7 @@
 
     <link rel="stylesheet" href="<?= BASE_URL ?>css/responsive.css" />
 
+    
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>     
 
@@ -85,7 +79,9 @@
 
     <link href="https://fonts.cdnfonts.com/css/neue-haas-grotesk-display-pro?styles=82961,82962,82965,82966,82963,82964,82959,82960" rel="stylesheet">
                 
+<link rel="stylesheet" href="<?= BASE_URL ?>_home-classes-when-video.css" /> 
 
+    
     <!-- Needed by Hinge navigation -->
     <link rel="stylesheet" href="<?= BASE_URL ?>hinge-framer-assets/framer-hinge-styles.css" /> 
 

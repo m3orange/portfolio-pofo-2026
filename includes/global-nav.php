@@ -1,112 +1,90 @@
-<div class="hinge" id="hinge">
-  <!-- Menu: revealed when the page tips back -->
-  <nav class="hinge__menu" id="hinge-menu" aria-label="Main">
-    <ol class="hinge__links">
-      <li class="hinge__mask">
-        <a class="hinge__rise" style="--i:0" href="#work">
-          <span class="hinge__link">
-            <span class="hinge__num" aria-hidden="true"><span>01</span><span>→</span></span>
-            <span class="hinge__label">Home</span>
-          </span>
-        </a>
-      </li>
-      <li class="hinge__mask">
-        <a class="hinge__rise" style="--i:1" href="#studio">
-          <span class="hinge__link">
-            <span class="hinge__num" aria-hidden="true"><span>02</span><span>→</span></span>
-            <span class="hinge__label">Design<>Code</span>
-          </span>
-        </a>
-      </li>
-      <li class="hinge__mask">
-        <a class="hinge__rise" style="--i:2" href="#process">
-          <span class="hinge__link">
-            <span class="hinge__num" aria-hidden="true"><span>03</span><span>→</span></span>
-            <span class="hinge__label">Résumé</span>
-          </span>
-        </a>
-      </li>
-      <li class="hinge__mask">
-        <a class="hinge__rise" style="--i:3" href="#journal">
-          <span class="hinge__link">
-            <span class="hinge__num" aria-hidden="true"><span>04</span><span>→</span></span>
-            <span class="hinge__label">Work</span>
-          </span>
-        </a>
-      </li>
-    </ol>
+<!-- <div class="loading-bar"></div> -->
 
-    
-    <div class="hinge__side">
-      <div class="hinge__mask">
-        <div class="hinge__rise" style="--i:2">
-          <div class="hinge__eyebrow">Say hello</div>
-          <a class="hinge__email" href="mailto:hello@yourstudio.com">hello@yourstudio.com</a>
-        </div>
-      </div>
-      <div class="hinge__mask">
-        <div class="hinge__rise" style="--i:3">
-          <div class="hinge__eyebrow">Language</div>
-          <span class="hinge__lang" role="group" aria-label="Language">
-            <span class="hinge__lang-pill" aria-hidden="true"></span>
-            <button type="button" aria-pressed="true">EN</button>
-            <button type="button" aria-pressed="false">ES</button>
-            <button type="button" aria-pressed="false">DE</button>
-          </span>
-        </div>
-      </div>
-      <div class="hinge__mask">
-        <div class="hinge__rise" style="--i:4">
-          <div class="hinge__eyebrow">Follow</div>
-          <span class="hinge__social">
-            <a href="#" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
-            <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a href="#" target="_blank" rel="noopener noreferrer">Pinterest <span aria-hidden="true">↗</span></a>
-          </span>
-        </div>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Top bar stays on top of everything -->
-  <header class="hinge__bar">
-
-    <a class="hinge__logo" href="<?= BASE_URL ?>index.php" class="mega-nav__logo">
-        <img src="<?= BASE_URL ?>images/mmunoz-logo/mmunoz-logo-horizontal-white.svg" data-rjs="<?= BASE_URL ?>images/munoz-logo-horizontal-white-06.svg" alt="Michelle Muñoz">
-    </a>
-
-    <button class="hinge__toggle" type="button" aria-expanded="false" aria-controls="hinge-menu" aria-label="Open menu">
-      <span class="hinge__glass" aria-hidden="true"></span>
-      <span class="hinge__solid" aria-hidden="true"></span>
-      <span class="hinge__word" aria-hidden="true"><span>Menu</span><span>Close</span></span>
-      <span class="hinge__icon" aria-hidden="true">
-        <svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <line x1="3" y1="6" x2="15" y2="6" />
-          <line x1="3" y1="12" x2="15" y2="12" />
-        </svg>
-      </span>
-    </button>
-  </header>
-
-  <!-- Your page content: this is what tips back -->
-  <main class="hinge__page">
-    <img class="hinge__photo" src="<?= BASE_URL ?>images/bg-gradients/floating-abstracts-06.jpg" alt="">
-    <div class="hinge__shade"></div>
-    <div class="hinge__hero">
+<!--
+Demo:         https://codyhouse.co/ds/components/app/mega-site-navigation
+iFrame Only:  https://codyhouse.co/app/components/demo/demo-mega-site-navigation
+-->
 
 
-    <div class="fpo-text-box">
-      <img src="images/fpo/fpo-hero-text-02.png" />
-      <!-- <div class="seeking-text">Seeking a position in design engineering</div> -->
-    </div>
 
-      <!-- <h1>Spaces shaped by light</h1>
-      <p>An architecture and interiors studio designing calm homes, schools and workplaces.<small>Est. 2012 · Copenhagen</small></p> -->
-    </div>
-    <button class="hinge__catch" type="button" aria-label="Close menu" tabindex="-1"></button>
-  </main>
+        <!--?php include ROOT_PATH . 'includes/media-queries-guide.php'; ?-->
+
+     
+      <header class="mega-nav mega-nav--desktop@md position-relative js-mega-nav mega-nav--desktop backdrop-blur-10 m3-tweaks" class="js" data-theme="dark">
+        <!--
+        To activate hover again, add data-hover="on" in the header tag: 
+        <header class="mega-nav mega-nav--desktop@md position-relative js-mega-nav mega-nav--desktop m3-tweaks" data-hover="on" class="js" data-theme="dark"></header>
+        -->
+        <nav class="navbar bg-transparent navbar-top navbar-transparent-no-sticky full-width-pull-menu white-link no-transition">
+            <div class="mega-nav__container">
+            
+                <!-- 👇 logo --> 
+                <a class="logo" href="<?= BASE_URL ?>index.php" class="mega-nav__logo">
+                    <img src="<?= BASE_URL ?>images/munoz-logo-horizontal-white-06.svg" data-rjs="<?= BASE_URL ?>images/munoz-logo-horizontal-white-06.svg" alt="Michelle Muñoz">
+                </a>
+                
+                <!-- 👇  Hamburger in mobile -->
+                <div class="mega-nav__icon-btns mega-nav__icon-btns--mobile">
+                    <button class="mega-nav__icon-btn mega-nav__icon-btn--menu" aria-label="Toggle menu"
+                    aria-controls="mega-nav-navigation"><svg class="icon" viewBox="0 0 24 24">
+                        <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square" stroke-miterlimit="10"
+                        stroke-width="2">
+                        <path d="M1 6h22"></path>
+                        <path d="M1 12h22"></path>
+                        <path d="M1 18h22"></path>
+                        </g>
+                    </svg></button>
+                </div><!--mega-nav__icon-btns mega-nav__icon-btns--mobile-->
+                        
+            
+                <div class="mega-nav__nav js-mega-nav__nav" id="mega-nav-navigation" role="navigation" aria-label="Main">
+                    <div class="mega-nav__nav-inner"  style="justify-content: flex-end!important;">
+                        <ul class="mega-nav__items">
 
 
-</div>
+                            <!-- 👇 Single links -->
+                            <li class="mega-nav__item"><a href="<?= BASE_URL ?>about.php" class="mega-nav__control" title="Design<>Code">Design<>Code</a></li>
+                            <li class="mega-nav__item"><a href="<?= BASE_URL ?>resume.php" class="mega-nav__control" title="Resumé">Resumé</a></li>
+         
+                                        
+                            <!-- 👇 Mega Menu: Button-->
+                            <li class="mega-nav__item js-mega-nav__item">
+                            <button class="mega-nav__control js-mega-nav__control">Featured Projects 
+                                <i class="mega-nav__arrow-icon" aria-hidden="true">    
+                                <svg class="icon" viewBox="0 0 16 16">
+                                    <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                                    stroke-miterlimit="10" stroke-width="2">
+                                    <path d="M2 2l12 12"></path>
+                                    <path d="M14 2L2 14"></path>
+                                    </g>
+                                </svg>
+                                </i>
+                            </button>
+                                <!-- Mega Menu: Dropdown -->
+                                <div class="mega-nav__sub-nav-wrapper">
 
-<div id="pagetop"></div>
+                                        <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-3">
+                                            <?php include ROOT_PATH . 'includes/global-nav-menu-cards.php'; ?>
+                                        </div>
+                                </div>
+                            </li><!--mega-nav__item js-mega-nav__item-->
+
+                            <li class="mega-nav__item"><a href="<?= BASE_URL ?>about.php" class="mega-nav__control" title="Design<>Code">LinkedIn</a></li>
+                            <li class="mega-nav__item"><a href="<?= BASE_URL ?>about.php" class="mega-nav__control" title="Design<>Code">Contact</a></li>
+                        </ul>
+                    </div><!--mega-nav__nav-inner-->
+                </div><!--mega-nav__nav js-mega-nav__nav-->
+            
+
+            </div><!--mega-nav__container-->
+        </nav>
+
+      </header>
+      <!-- End: Mega Menu-->
+
+      
+
+        <!--?php include ROOT_PATH . 'includes/temp-handy-links.php'; ?-->
+
+    <div id="pagetop"></div>
+

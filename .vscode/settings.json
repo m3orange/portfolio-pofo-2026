@@ -15,5 +15,8 @@
  },
  "[css]": {
   "editor.defaultFormatter": "vscode.css-language-features"
- }
+},
+"[php]": {
+  "editor.defaultFormatter": "DEVSENSE.phptools-vscode"
+}
 }

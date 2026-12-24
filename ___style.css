@@ -22,7 +22,7 @@ CORRECT
 
 :root {
 
-    --primary-color: #FF5D00!important;
+    --primary-color: #ff4c00!important;
     /* --primary-accent: blue; */
     --ibm-sans-headers-01: "IBM Plex Sans", IBM Plex Sans, "Helvetica", sans-serif!important; font-weight: 500!important;
     --ibm-sans-body-01:    "IBM Plex Sans", IBM Plex Sans, "Helvetica", sans-serif!important; font-weight: 400!important;

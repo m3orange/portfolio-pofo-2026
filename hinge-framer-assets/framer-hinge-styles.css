@@ -2,13 +2,25 @@ body {
   margin: 0;
 }
 
-.hinge {
-  --h-bg: #ECE8DF;
-  /* menu backdrop */
+/* Default:
+
+  --h-bg: #16150F;
+  /* menu backdrop 
   --h-ink: #16150F;
-  /* text */
+  /* text
   --h-muted: rgba(22, 21, 15, .5);
-  --h-accent: #2B45F5;
+
+  */
+
+
+.hinge {
+  --h-bg: #16150F;
+  /* menu backdrop */
+--h-ink: #ECE8DF;
+  /* text */
+--h-muted: rgba(236, 232, 223, .5);
+
+  --h-accent: var(--primary-color);
   /* close button, hover arrow, language pill */
   --h-on-photo: #fff;
   /* header color while closed */
@@ -231,23 +243,22 @@ body {
 }
 
 /* ---------- The page that tips back ---------- */
+
 .hinge__page {
   position: absolute;
   inset: 0;
   overflow: hidden;
   background: #1A1916;
   transform-origin: 50% 100%;
-  transform: perspective(var(--h-persp, 1400px)) translateY(0) scale(1) rotateX(0deg);
+  transform: none;
   transition: transform var(--h-dur) var(--h-ease), border-radius var(--h-dur) var(--h-ease), box-shadow var(--h-dur) var(--h-ease);
-  will-change: transform;
 }
 
 .hinge.is-open .hinge__page {
-  transform: perspective(var(--h-persp, 1400px)) translateY(var(--h-drop, 360px)) scale(var(--h-scale, 1.04)) rotateX(var(--h-tilt));
+  transform: translateY(var(--h-drop, 360px));
   border-radius: var(--h-radius-open);
   box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .45);
 }
-
 .hinge__photo {
   position: absolute;
   inset: 0;
@@ -261,19 +272,24 @@ body {
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 28%, rgba(0, 0, 0, 0) 46%, rgba(0, 0, 0, .62) 100%);
+    border: 4px solid yellow;
 }
 
 .hinge__hero {
+  /*
   position: absolute;
   left: var(--h-pad);
   right: var(--h-pad);
   bottom: 44px;
+
+
   color: #fff;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
+    */
 }
 
 .hinge__hero h1 {
@@ -328,7 +344,7 @@ body {
   align-items: center;
   justify-content: space-between;
   pointer-events: none;
-  z-index: 2;
+  z-index: 10;
 }
 
 .hinge__bar>* {
@@ -350,7 +366,7 @@ body {
 }
 
 .hinge__logo img{
-  max-width: 270px;
+  max-width: 80px;
 }
 
 .hinge__toggle {
@@ -476,4 +492,52 @@ body {
     transition-duration: .01ms !important;
     transition-delay: 0s !important;
   }
+}
+
+/* animate.css has its own .hinge animation, so turn it off for the menu */
+#hinge.hinge { animation: none; }
+
+
+
+
+/* ---------- Work submenu ---------- */
+.hinge__col { position: relative; }
+.hinge__sub-toggle { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit;
+  text-align: left; cursor: pointer; font: inherit; }
+.hinge__chev { align-self: center; margin-left: 14px; font-size: 28px; color: var(--h-muted);
+  transition: transform .45s var(--h-ease); }
+.hinge__links .hinge__has-sub.is-expanded .hinge__link { opacity: 1; }   /* keep "Work" dark while its list is open */
+.hinge__has-sub.is-expanded .hinge__chev { transform: rotate(45deg); color: var(--h-accent); }
+
+.hinge__sub { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .55s var(--h-ease); }
+.hinge__has-sub.is-expanded .hinge__sub { grid-template-rows: 1fr; }
+.hinge__sub-inner { min-height: 0; overflow: hidden; }
+.hinge__sublinks { list-style: none; margin: 0; padding: 14px 0 6px 37px; display: flex; flex-direction: column; gap: 2px; }
+.hinge__sublink { display: inline-flex; align-items: center; gap: 12px; padding: 5px 0;
+  font-size: 22px; letter-spacing: -.02em; color: var(--h-muted);
+  opacity: 0; transform: translateY(8px); transition: color .25s, opacity .35s ease, transform .45s var(--h-ease); }
+.hinge__has-sub.is-expanded .hinge__sublink { opacity: 1; transform: none; }
+.hinge__has-sub.is-expanded .hinge__sublinks li:nth-child(1) .hinge__sublink { transition-delay: .05s; }
+.hinge__has-sub.is-expanded .hinge__sublinks li:nth-child(2) .hinge__sublink { transition-delay: .09s; }
+.hinge__has-sub.is-expanded .hinge__sublinks li:nth-child(3) .hinge__sublink { transition-delay: .13s; }
+.hinge__has-sub.is-expanded .hinge__sublinks li:nth-child(4) .hinge__sublink { transition-delay: .17s; }
+.hinge__has-sub.is-expanded .hinge__sublinks li:nth-child(5) .hinge__sublink { transition-delay: .21s; }
+.hinge__has-sub.is-expanded .hinge__sublinks li:nth-child(6) .hinge__sublink { transition-delay: .25s; }
+.hinge__sublink:hover, .hinge__sublink:focus-visible { color: var(--h-ink); }
+.hinge__subthumb { display: none; width: 56px; height: 36px; object-fit: cover; border-radius: 4px; }
+
+/* Preview image (desktop only) — follows the cursor; JS sets its position */
+.hinge__preview { position: absolute; left: 0; top: 0; width: min(320px, 40%); aspect-ratio: 16 / 10;
+  margin: 0; border-radius: 8px; overflow: hidden; pointer-events: none; z-index: 3;
+  opacity: 0; scale: .9; translate: var(--px, 0px) var(--py, 0px);
+  transition: opacity .25s ease, scale .35s var(--h-ease); box-shadow: 0 20px 40px -20px rgba(0,0,0,.35); }
+.hinge__preview.is-visible { opacity: 1; scale: 1; }
+.hinge__preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Touch / small screens: no hover, so show a thumbnail beside each project instead */
+@media (max-width: 760px), (hover: none) {
+  .hinge__preview { display: none; }
+  .hinge__subthumb { display: block; }
+  .hinge__sublinks { padding-left: 0; }
+  .hinge__sublink { font-size: 18px; color: var(--h-ink); }
 }
